@@ -1,0 +1,1073 @@
+location_id,city,location_name,pollutant,parameter_api_name,sensor_id,unit,granularity,n_candidate_sensors,records_2025,records_2026,total_records,first_local_date,last_local_date,selection_status,selection_rule
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",pm25,pm25,12236558,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-28,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",pm10,pm10,12236557,µg/m³,hourly,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",no2,no2,12236555,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",co,co,12236553,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",o3,o3,12236556,µg/m³,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",so2,so2,12236560,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",no,no,12236554,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",nox,nox,14342125,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",pm25,pm25,12236531,µg/m³,hourly,2,315,281,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",pm10,pm10,12236530,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",no2,no2,12236528,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",co,co,12236526,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",o3,o3,12236529,µg/m³,daily,2,315,282,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",so2,so2,12236533,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",no,no,12236527,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",nox,nox,14342116,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",pm25,pm25,12235671,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",pm10,pm10,12235670,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",no2,no2,12235668,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",co,co,12235666,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",o3,o3,12235669,µg/m³,daily,2,314,265,579,2025-02-19,2026-10-03,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",so2,so2,12235673,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",no,no,12235667,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",nox,nox,14340876,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",pm25,pm25,12236549,µg/m³,hourly,2,272,286,558,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",pm10,pm10,12236548,µg/m³,hourly,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",no2,no2,12236546,ppb,daily,2,313,286,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",co,co,12236544,ppb,daily,2,271,286,557,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",o3,o3,12236547,µg/m³,daily,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",so2,so2,12236551,ppb,daily,2,313,285,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",no,no,12236545,ppb,daily,1,313,286,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",nox,nox,14342122,ppb,daily,1,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",pm25,pm25,12236540,µg/m³,hourly,2,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",pm10,pm10,12236539,µg/m³,hourly,2,314,283,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",no2,no2,12236537,ppb,daily,2,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",co,co,12236535,ppb,daily,2,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",o3,o3,12236538,µg/m³,daily,2,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",so2,so2,12236542,ppb,daily,2,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",no,no,12236536,ppb,daily,1,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",nox,nox,14342119,ppb,daily,1,314,285,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",pm25,pm25,12236567,µg/m³,hourly,2,307,262,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",pm10,pm10,12236566,µg/m³,hourly,2,307,262,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",no2,no2,12236564,ppb,daily,2,307,258,565,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",co,co,12236562,ppb,daily,2,307,262,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",o3,o3,12236565,µg/m³,daily,2,307,261,568,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",so2,so2,12236569,ppb,daily,2,307,261,568,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",no,no,12236563,ppb,daily,1,307,257,564,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",nox,nox,14341038,ppb,daily,1,307,258,565,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",pm25,pm25,12236576,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",pm10,pm10,12236575,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",no2,no2,12236573,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",co,co,12236571,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",o3,o3,12236574,µg/m³,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",so2,so2,12236578,ppb,daily,2,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",no,no,12236572,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",nox,nox,14342128,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",pm25,pm25,12236585,µg/m³,hourly,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",pm10,pm10,12236584,µg/m³,hourly,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",no2,no2,12236582,ppb,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",co,co,12236580,ppb,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",o3,o3,12236583,µg/m³,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",so2,so2,12236587,ppb,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",no,no,12236581,ppb,daily,1,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",nox,nox,14342131,ppb,daily,1,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",pm25,pm25,12235361,µg/m³,hourly,2,267,225,492,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",pm10,pm10,12235360,µg/m³,hourly,2,267,221,488,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",no2,no2,12235358,ppb,daily,2,267,225,492,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",co,co,12235356,ppb,daily,2,267,181,448,2025-02-19,2026-08-06,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",o3,o3,12235359,µg/m³,daily,2,267,225,492,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",so2,so2,12235363,ppb,daily,2,267,225,492,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",no,no,12235357,ppb,daily,1,267,225,492,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",nox,nox,14341816,ppb,daily,1,269,225,494,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",pm25,pm25,14406995,µg/m³,hourly,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",pm10,pm10,14411592,µg/m³,hourly,1,73,163,236,2025-10-19,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",no2,no2,14406992,ppb,daily,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",co,co,14406990,ppb,daily,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",o3,o3,14406994,µg/m³,daily,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",so2,so2,14406996,ppb,daily,1,74,162,236,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",no,no,14406991,ppb,daily,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",nox,nox,14406993,ppb,daily,1,74,163,237,2025-10-18,2026-10-11,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",pm25,pm25,12235240,µg/m³,hourly,2,260,275,535,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",pm10,pm10,12235239,µg/m³,hourly,2,261,273,534,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",no2,no2,12235237,ppb,daily,2,262,276,538,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",co,co,12235235,ppb,daily,2,262,276,538,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",o3,o3,12235238,µg/m³,daily,2,261,275,536,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",so2,so2,12235242,ppb,daily,2,262,275,537,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",no,no,12235236,ppb,daily,1,262,276,538,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",nox,nox,14340793,ppb,daily,1,262,276,538,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",pm25,pm25,12235249,µg/m³,hourly,2,311,268,579,2025-02-19,2026-10-28,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",pm10,pm10,12235248,µg/m³,hourly,2,311,271,582,2025-02-19,2026-10-28,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",no2,no2,12235246,ppb,daily,2,296,266,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",co,co,12235244,ppb,daily,2,267,269,536,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",o3,o3,12235247,µg/m³,daily,2,312,274,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",so2,so2,12235251,ppb,daily,2,311,249,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",no,no,12235245,ppb,daily,1,295,186,481,2025-02-19,2026-08-06,confirmed,both_years_most_records_then_first_listed
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",nox,nox,14340796,ppb,daily,1,295,186,481,2025-02-19,2026-08-06,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",pm25,pm25,12235258,µg/m³,hourly,2,314,281,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",pm10,pm10,12235257,µg/m³,hourly,2,314,280,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",no2,no2,12235255,ppb,daily,2,314,272,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",co,co,12235253,ppb,daily,2,314,280,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",o3,o3,12235256,µg/m³,daily,2,314,272,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",so2,so2,12235260,ppb,daily,2,314,281,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",no,no,12235254,ppb,daily,1,314,272,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",nox,nox,14340799,ppb,daily,1,314,272,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",pm25,pm25,12235267,µg/m³,hourly,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",pm10,pm10,12235266,µg/m³,hourly,2,312,284,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",no2,no2,12235264,ppb,daily,2,296,270,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",co,co,12235262,ppb,daily,2,309,285,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",o3,o3,12235265,µg/m³,daily,2,311,285,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",so2,so2,12235269,ppb,daily,2,301,285,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",no,no,12235263,ppb,daily,1,296,270,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",nox,nox,14340802,ppb,daily,1,296,270,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",pm25,pm25,12243008,µg/m³,hourly,1,232,200,432,2025-02-19,2026-10-22,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",pm10,pm10,12243007,µg/m³,hourly,1,232,200,432,2025-02-19,2026-10-22,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",no2,no2,12243005,ppb,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",co,co,12243003,ppb,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",o3,o3,12243006,µg/m³,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",so2,so2,12243010,ppb,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",no,no,12243004,ppb,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",nox,nox,14342235,ppb,daily,1,232,232,464,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",pm25,pm25,12237600,µg/m³,hourly,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",pm10,pm10,12237599,µg/m³,hourly,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",no2,no2,12237597,ppb,daily,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",co,co,12237595,ppb,daily,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",o3,o3,12237598,µg/m³,daily,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",so2,so2,12237602,ppb,daily,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",no,no,12237596,ppb,daily,1,240,125,365,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",nox,nox,14341349,ppb,daily,1,240,126,366,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",pm25,pm25,12235370,µg/m³,hourly,2,285,193,478,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",pm10,pm10,12235369,µg/m³,hourly,2,285,146,431,2025-02-19,2026-10-17,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",no2,no2,12235367,ppb,daily,2,285,200,485,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",co,co,12235365,ppb,daily,2,285,200,485,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",o3,o3,12235368,µg/m³,daily,2,285,182,467,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",so2,so2,12235372,ppb,daily,2,285,200,485,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",no,no,12235366,ppb,daily,1,285,200,485,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",nox,nox,14340829,ppb,daily,1,285,197,482,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",pm25,pm25,12237645,µg/m³,hourly,1,285,170,455,2025-02-19,2026-10-05,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",pm10,pm10,12237644,µg/m³,hourly,1,285,152,437,2025-02-19,2026-10-17,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",no2,no2,12237642,ppb,daily,1,285,179,464,2025-02-19,2026-10-17,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",co,co,12237640,ppb,daily,1,285,147,432,2025-02-19,2026-10-17,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",o3,o3,12237643,µg/m³,daily,1,285,183,468,2025-02-19,2026-10-18,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",so2,so2,12237647,ppb,daily,1,285,181,466,2025-02-19,2026-10-18,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",no,no,12237641,ppb,daily,1,285,179,464,2025-02-19,2026-10-17,confirmed,both_years_most_records_then_first_listed
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",nox,nox,14341355,ppb,daily,1,285,184,469,2025-02-19,2026-10-18,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",pm25,pm25,12235285,µg/m³,hourly,2,310,279,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",pm10,pm10,12235284,µg/m³,hourly,2,310,277,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",no2,no2,12235282,ppb,daily,2,307,254,561,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",co,co,12235280,ppb,daily,2,309,246,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",o3,o3,12235283,µg/m³,daily,2,309,272,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",so2,so2,12235287,ppb,daily,2,309,278,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",no,no,12235281,ppb,daily,1,307,254,561,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",nox,nox,14340805,ppb,daily,1,307,254,561,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",pm25,pm25,12236308,µg/m³,hourly,2,289,276,565,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",pm10,pm10,12236307,µg/m³,hourly,2,294,276,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",no2,no2,12236305,ppb,daily,2,296,276,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",co,co,12236303,ppb,daily,2,289,276,565,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",o3,o3,12236306,µg/m³,daily,2,295,276,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",so2,so2,12236310,ppb,daily,2,294,276,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",no,no,12236304,ppb,daily,1,297,276,573,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",nox,nox,14340998,ppb,daily,1,297,276,573,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",pm25,pm25,12235796,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",pm10,pm10,12235795,µg/m³,hourly,2,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",no2,no2,12235793,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",co,co,12235791,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",o3,o3,12235794,µg/m³,daily,2,314,258,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",so2,so2,12235798,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",no,no,12235792,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10780,Chennai,"Manali Village, Chennai - TNPCB",nox,nox,14340913,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",pm25,pm25,12235653,µg/m³,hourly,2,296,279,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",pm10,pm10,12235652,µg/m³,hourly,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",no2,no2,12235650,ppb,daily,2,296,278,574,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",co,co,12235648,ppb,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",o3,o3,12235651,µg/m³,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",so2,so2,12235655,ppb,daily,2,296,278,574,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",no,no,12235649,ppb,daily,1,296,278,574,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2586,Chennai,"Manali, Chennai - CPCB",nox,nox,14340870,ppb,daily,1,296,278,574,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",pm25,pm25,12236290,µg/m³,hourly,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",pm10,pm10,12236289,µg/m³,hourly,1,312,263,575,2025-02-19,2026-10-21,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",no2,no2,12236287,ppb,daily,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",co,co,12236285,ppb,daily,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",o3,o3,12236288,µg/m³,daily,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",so2,so2,12236292,ppb,daily,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",no,no,12236286,ppb,daily,1,312,268,580,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12046,Chennai,"Perungudi, Chennai - TNPCB",nox,nox,14340992,ppb,daily,1,312,249,561,2025-02-19,2026-09-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",pm25,pm25,12236299,µg/m³,hourly,2,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",pm10,pm10,12236298,µg/m³,hourly,2,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",no2,no2,12236296,ppb,daily,2,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",co,co,12236294,ppb,daily,2,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",o3,o3,12236297,µg/m³,daily,2,266,273,539,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",so2,so2,12236301,ppb,daily,2,266,273,539,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",no,no,12236295,ppb,daily,1,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11578,Chennai,"Royapuram, Chennai - TNPCB",nox,nox,14340995,ppb,daily,1,278,273,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",pm25,pm25,12235531,µg/m³,hourly,2,286,285,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",pm10,pm10,12235530,µg/m³,hourly,2,286,285,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",no2,no2,12235528,ppb,daily,2,286,283,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",co,co,12235526,ppb,daily,2,286,286,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",o3,o3,12235529,µg/m³,daily,2,286,279,565,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",so2,so2,12235533,ppb,daily,2,286,286,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",no,no,12235527,ppb,daily,1,286,283,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",nox,nox,14340852,ppb,daily,1,286,283,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",pm25,pm25,12235698,µg/m³,hourly,2,315,284,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",pm10,pm10,12235697,µg/m³,hourly,2,315,282,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",no2,no2,12235695,ppb,daily,2,315,282,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",co,co,12235693,ppb,daily,2,315,277,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",o3,o3,12235696,µg/m³,daily,2,315,283,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",so2,so2,12235700,ppb,daily,2,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",no,no,12235694,ppb,daily,1,315,281,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6932,Delhi,"Alipur, Delhi - DPCC",nox,nox,14340882,ppb,daily,1,315,281,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",pm25,pm25,12235610,µg/m³,hourly,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",pm10,pm10,12235609,µg/m³,hourly,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",no2,no2,12235607,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",co,co,12235605,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",o3,o3,12235608,µg/m³,daily,2,314,283,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",so2,so2,12235612,ppb,daily,2,311,288,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",no,no,12235606,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+235,Delhi,"Anand Vihar, New Delhi - DPCC",nox,nox,14340864,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",pm25,pm25,12235002,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",pm10,pm10,12235001,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",no2,no2,12234999,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",co,co,12234997,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",o3,o3,12235000,µg/m³,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",so2,so2,12235004,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",no,no,12234998,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",nox,nox,14340737,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",pm25,pm25,12235294,µg/m³,hourly,2,315,284,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",pm10,pm10,12235293,µg/m³,hourly,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",no2,no2,12235291,ppb,daily,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",co,co,12235289,ppb,daily,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",o3,o3,12235292,µg/m³,daily,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",so2,so2,12235296,ppb,daily,1,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",no,no,12235290,ppb,daily,1,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8472,Delhi,"Bawana, Delhi - DPCC",nox,nox,14340808,ppb,daily,1,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",pm25,pm25,12236361,µg/m³,hourly,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",pm10,pm10,12236360,µg/m³,hourly,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",no2,no2,12236358,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",co,co,12236356,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",o3,o3,12236359,µg/m³,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",so2,so2,12236363,ppb,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",no,no,12236357,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11603,Delhi,"Chandni Chowk, Delhi - IITM",nox,nox,14342050,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",pm25,pm25,12234760,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",pm10,pm10,12234759,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",no2,no2,12234757,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",co,co,12234755,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",o3,o3,12234758,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",so2,so2,12234762,ppb,daily,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",no,no,12234756,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5626,Delhi,"DTU, New Delhi - CPCB",nox,nox,14340704,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",pm25,pm25,12235011,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",pm10,pm10,12235010,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",no2,no2,12235008,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",co,co,12235006,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",o3,o3,12235009,µg/m³,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",so2,so2,12235013,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",no,no,12235007,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",nox,nox,14340740,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",pm25,pm25,12235020,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",pm10,pm10,12235019,µg/m³,hourly,2,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",no2,no2,12235017,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",co,co,12235015,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",o3,o3,12235018,µg/m³,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",so2,so2,12235022,ppb,daily,2,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",no,no,12235016,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",nox,nox,14340743,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",pm25,pm25,12234735,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",pm10,pm10,12234734,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",no2,no2,12234732,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",co,co,12234730,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",o3,o3,12234733,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",so2,so2,12234737,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",no,no,12234731,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",nox,nox,14341689,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",pm25,pm25,12234753,µg/m³,hourly,2,314,280,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",pm10,pm10,12234752,µg/m³,hourly,2,314,280,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",no2,no2,12234750,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",co,co,12234748,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",o3,o3,12234751,µg/m³,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",so2,so2,12234754,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",no,no,12234749,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5613,Delhi,"ITO, New Delhi - CPCB",nox,nox,14341687,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",pm25,pm25,12235029,µg/m³,hourly,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",pm10,pm10,12235028,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",no2,no2,12235026,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",co,co,12235024,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",o3,o3,12235027,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",so2,so2,12235031,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",no,no,12235025,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",nox,nox,14340746,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",pm25,pm25,12235038,µg/m³,hourly,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",pm10,pm10,12235037,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",no2,no2,12235035,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",co,co,12235033,ppb,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",o3,o3,12235036,µg/m³,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",so2,so2,12235040,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",no,no,12235034,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",nox,nox,14340749,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",pm25,pm25,12235047,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",pm10,pm10,12235046,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",no2,no2,12235044,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",co,co,12235042,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",o3,o3,12235045,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",so2,so2,12235049,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",no,no,12235043,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",nox,nox,14340752,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",pm25,pm25,12234778,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",pm10,pm10,12234777,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",no2,no2,12234775,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",co,co,12234773,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",o3,o3,12234776,µg/m³,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",so2,so2,12234780,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",no,no,12234774,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",nox,nox,14340710,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",pm25,pm25,12235303,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",pm10,pm10,12235302,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",no2,no2,12235300,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",co,co,12235298,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",o3,o3,12235301,µg/m³,daily,2,315,283,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",so2,so2,12235305,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",no,no,12235299,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10486,Delhi,"Mundka, Delhi - DPCC",nox,nox,14340811,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",pm25,pm25,12234744,µg/m³,hourly,2,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",pm10,pm10,12234743,µg/m³,hourly,2,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",no2,no2,12234741,ppb,daily,2,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",co,co,12234739,ppb,daily,2,315,274,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",o3,o3,12234742,µg/m³,daily,2,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",so2,so2,12234746,ppb,daily,2,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",no,no,12234740,ppb,daily,1,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",nox,nox,14341688,ppb,daily,1,315,275,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",pm25,pm25,12235065,µg/m³,hourly,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",pm10,pm10,12235064,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",no2,no2,12235062,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",co,co,12235060,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",o3,o3,12235063,µg/m³,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",so2,so2,12235067,ppb,daily,2,313,286,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",no,no,12235061,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10488,Delhi,"Najafgarh, Delhi - DPCC",nox,nox,14340758,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",pm25,pm25,12235056,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",pm10,pm10,12235055,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",no2,no2,12235053,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",co,co,12235051,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",o3,o3,12235054,µg/m³,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",so2,so2,12235058,ppb,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",no,no,12235052,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10485,Delhi,"Narela, Delhi - DPCC",nox,nox,14340755,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",pm25,pm25,12235083,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",pm10,pm10,12235082,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",no2,no2,12235080,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",co,co,12235078,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",o3,o3,12235081,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",so2,so2,12235085,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",no,no,12235079,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",nox,nox,14340764,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",pm25,pm25,12235074,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",pm10,pm10,12235073,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",no2,no2,12235071,ppb,daily,2,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",co,co,12235069,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",o3,o3,12235072,µg/m³,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",so2,so2,12235076,ppb,daily,2,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",no,no,12235070,ppb,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",nox,nox,14340761,ppb,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",pm25,pm25,12235101,µg/m³,hourly,2,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",pm10,pm10,12235100,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",no2,no2,12235098,ppb,daily,2,310,288,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",co,co,12235096,ppb,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",o3,o3,12235099,µg/m³,daily,2,312,288,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",so2,so2,12235103,ppb,daily,2,314,286,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",no,no,12235097,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6960,Delhi,"Patparganj, Delhi - DPCC",nox,nox,14340769,ppb,daily,1,310,288,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",pm25,pm25,12234796,µg/m³,hourly,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",pm10,pm10,12234795,µg/m³,hourly,2,308,289,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",no2,no2,12234793,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",co,co,12234791,ppb,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",o3,o3,12234794,µg/m³,daily,2,306,288,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",so2,so2,12234798,ppb,daily,2,308,288,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",no,no,12234792,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",nox,nox,14340716,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",pm25,pm25,12235321,µg/m³,hourly,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",pm10,pm10,12235320,µg/m³,hourly,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",no2,no2,12235318,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",co,co,12235316,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",o3,o3,12235319,µg/m³,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",so2,so2,12235323,ppb,daily,1,312,287,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",no,no,12235317,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6356,Delhi,"Pusa, Delhi - DPCC",nox,nox,14340817,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",pm25,pm25,12234787,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",pm10,pm10,12234786,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",no2,no2,12234784,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",co,co,12234782,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",o3,o3,12234785,µg/m³,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",so2,so2,12234789,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",no,no,12234783,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+17,Delhi,"R K Puram, Delhi - DPCC",nox,nox,14340713,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",pm25,pm25,12235092,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",pm10,pm10,12235091,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",no2,no2,12235089,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",co,co,12235087,ppb,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",o3,o3,12235090,µg/m³,daily,2,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",so2,so2,12235094,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",no,no,12235088,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10831,Delhi,"Rohini, Delhi - DPCC",nox,nox,14340766,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",pm25,pm25,12234726,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",pm10,pm10,12234725,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",no2,no2,12234723,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",co,co,12234721,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",o3,o3,12234724,µg/m³,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",so2,so2,12234728,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",no,no,12234722,ppb,daily,1,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5630,Delhi,"Shadipur, Delhi - CPCB",nox,nox,14341721,ppb,daily,1,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",pm25,pm25,12234769,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",pm10,pm10,12234768,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",no2,no2,12234766,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",co,co,12234764,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",o3,o3,12234767,µg/m³,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",so2,so2,12234771,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",no,no,12234765,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5586,Delhi,"Sirifort, Delhi - CPCB",nox,nox,14340707,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",pm25,pm25,12235110,µg/m³,hourly,2,311,287,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",pm10,pm10,12235109,µg/m³,hourly,2,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",no2,no2,12235107,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",co,co,12235105,ppb,daily,2,314,286,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",o3,o3,12235108,µg/m³,daily,2,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",so2,so2,12235112,ppb,daily,2,312,288,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",no,no,12235106,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",nox,nox,14340772,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",pm25,pm25,12235312,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",pm10,pm10,12235311,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",no2,no2,12235309,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",co,co,12235307,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",o3,o3,12235310,µg/m³,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",so2,so2,12235314,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",no,no,12235308,ppb,daily,1,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",nox,nox,14340814,ppb,daily,1,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",pm25,pm25,12235133,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",pm10,pm10,12235132,µg/m³,hourly,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",no2,no2,12235130,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",co,co,12235128,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",o3,o3,12235131,µg/m³,daily,2,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",so2,so2,12235135,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",no,no,12235129,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",nox,nox,14340778,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",pm25,pm25,12235124,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",pm10,pm10,12235123,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",no2,no2,12235121,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",co,co,12235119,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",o3,o3,12235122,µg/m³,daily,2,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",so2,so2,12235126,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",no,no,12235120,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+8915,Delhi,"Wazirpur, Delhi - DPCC",nox,nox,14340775,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",pm25,pm25,12237367,µg/m³,hourly,1,297,279,576,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",pm10,pm10,12237366,µg/m³,hourly,1,297,281,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",no2,no2,12237364,ppb,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",co,co,12237362,ppb,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",o3,o3,12237365,µg/m³,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",so2,so2,12237369,ppb,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",no,no,12237363,ppb,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409360,Guwahati,"IITG, Guwahati - PCBA",nox,nox,14341281,ppb,daily,1,297,284,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",pm25,pm25,12237618,µg/m³,hourly,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",pm10,pm10,12237617,µg/m³,hourly,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",no2,no2,12237615,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",co,co,12237613,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",o3,o3,12237616,µg/m³,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",so2,so2,12237620,ppb,daily,1,313,285,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",no,no,12237614,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",nox,nox,14342204,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",pm25,pm25,12236490,µg/m³,hourly,2,310,271,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",pm10,pm10,12236489,µg/m³,hourly,2,310,271,581,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",no2,no2,12236487,ppb,daily,2,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",co,co,12236485,ppb,daily,2,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",o3,o3,12236488,µg/m³,daily,2,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",so2,so2,12236491,ppb,daily,2,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",no,no,12236486,ppb,daily,1,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",nox,nox,14341026,ppb,daily,1,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",pm25,pm25,12235761,µg/m³,hourly,2,288,282,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",pm10,pm10,12235760,µg/m³,hourly,2,288,282,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",no2,no2,12235758,ppb,daily,2,288,257,545,2025-02-19,2026-10-03,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",co,co,12235756,ppb,daily,2,288,282,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",o3,o3,12235759,µg/m³,daily,2,288,281,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",so2,so2,12235763,ppb,daily,2,288,282,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",no,no,12235757,ppb,daily,1,288,257,545,2025-02-19,2026-10-03,confirmed,both_years_most_records_then_first_listed
+10903,Guwahati,"Railway Colony, Guwahati - APCB",nox,nox,14340902,ppb,daily,1,288,282,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",pm25,pm25,12235400,µg/m³,hourly,2,306,121,427,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",pm10,pm10,12235399,µg/m³,hourly,2,307,122,429,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",no2,no2,12235397,ppb,daily,2,308,123,431,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",co,co,12235395,ppb,daily,2,308,123,431,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",o3,o3,12235398,µg/m³,daily,2,308,123,431,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",so2,so2,12235402,ppb,daily,2,308,123,431,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",no,no,12235396,ppb,daily,1,308,122,430,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",nox,nox,14340833,ppb,daily,1,308,55,363,2025-02-19,2026-08-15,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",pm25,pm25,12242121,µg/m³,hourly,2,296,280,576,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",pm10,pm10,12242120,µg/m³,hourly,2,285,278,563,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",no2,no2,12242118,ppb,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",co,co,12242116,ppb,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",o3,o3,12242119,µg/m³,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",so2,so2,12242123,ppb,daily,2,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",no,no,12242117,ppb,daily,1,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",nox,nox,14340845,ppb,daily,1,296,282,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",pm25,pm25,12237098,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",pm10,pm10,12237097,µg/m³,hourly,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",no2,no2,12237095,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",co,co,12237093,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",o3,o3,12237096,µg/m³,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",so2,so2,12237100,ppb,daily,2,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",no,no,12237094,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",nox,nox,14341202,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",pm25,pm25,12235409,µg/m³,hourly,2,313,274,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",pm10,pm10,12235408,µg/m³,hourly,2,313,274,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",no2,no2,12235406,ppb,daily,2,314,277,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",co,co,12235404,ppb,daily,2,314,277,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",o3,o3,12235407,µg/m³,daily,2,314,276,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",so2,so2,12235411,ppb,daily,2,314,277,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",no,no,12235405,ppb,daily,1,314,277,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",nox,nox,14340836,ppb,daily,1,314,277,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",pm25,pm25,12235505,µg/m³,hourly,2,278,277,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",pm10,pm10,12235504,µg/m³,hourly,2,278,277,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",no2,no2,12235502,ppb,daily,2,281,285,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",co,co,12235500,ppb,daily,2,282,286,568,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",o3,o3,12235503,µg/m³,daily,2,280,284,564,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",so2,so2,12235507,ppb,daily,2,281,286,567,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",no,no,12235501,ppb,daily,1,281,285,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",nox,nox,14341845,ppb,daily,1,281,285,566,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",pm25,pm25,12237107,µg/m³,hourly,2,287,275,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",pm10,pm10,12237106,µg/m³,hourly,2,284,275,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",no2,no2,12237104,ppb,daily,2,287,275,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",co,co,12237102,ppb,daily,2,284,275,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",o3,o3,12237105,µg/m³,daily,2,287,275,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",so2,so2,12237109,ppb,daily,2,287,275,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",no,no,12237103,ppb,daily,1,287,275,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",nox,nox,14342157,ppb,daily,1,287,276,563,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",pm25,pm25,12237161,µg/m³,hourly,2,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",pm10,pm10,12237160,µg/m³,hourly,2,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",no2,no2,12237158,ppb,daily,2,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",co,co,12237156,ppb,daily,2,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",o3,o3,12237159,µg/m³,daily,1,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",so2,so2,12237163,ppb,daily,2,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",no,no,12237157,ppb,daily,1,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",nox,nox,14341223,ppb,daily,1,297,280,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",pm25,pm25,12237125,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",pm10,pm10,12237124,µg/m³,hourly,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",no2,no2,12237122,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",co,co,12237120,ppb,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",o3,o3,12237123,µg/m³,daily,2,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",so2,so2,12237127,ppb,daily,2,312,288,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",no,no,12237121,ppb,daily,1,312,265,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",nox,nox,14341208,ppb,daily,1,312,289,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm25,pm25,12237134,µg/m³,hourly,2,290,282,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",pm10,pm10,12237133,µg/m³,hourly,2,290,282,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no2,no2,12237131,ppb,daily,2,289,282,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",co,co,12237129,ppb,daily,2,289,282,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",o3,o3,12237132,µg/m³,daily,2,289,282,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",so2,so2,12237136,ppb,daily,2,289,282,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",no,no,12237130,ppb,daily,1,289,282,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",nox,nox,14341211,ppb,daily,1,290,282,572,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",pm25,pm25,12237089,µg/m³,hourly,2,310,279,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",pm10,pm10,12237088,µg/m³,hourly,2,310,279,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",no2,no2,12237086,ppb,daily,2,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",co,co,12237084,ppb,daily,2,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",o3,o3,12237087,µg/m³,daily,2,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",so2,so2,12237091,ppb,daily,2,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",no,no,12237085,ppb,daily,1,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",nox,nox,14341199,ppb,daily,1,310,287,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",pm25,pm25,12242164,µg/m³,hourly,2,289,288,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",pm10,pm10,12242163,µg/m³,hourly,2,289,288,577,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",no2,no2,12242161,ppb,daily,2,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",co,co,12242159,ppb,daily,2,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",o3,o3,12242162,µg/m³,daily,2,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",so2,so2,12242166,ppb,daily,2,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",no,no,12242160,ppb,daily,1,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",nox,nox,14341217,ppb,daily,1,289,289,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",pm25,pm25,12237116,µg/m³,hourly,2,309,286,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",pm10,pm10,12237115,µg/m³,hourly,2,309,284,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",no2,no2,12237113,ppb,daily,2,309,285,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",co,co,12237111,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",o3,o3,12237114,µg/m³,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",so2,so2,12237118,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",no,no,12237112,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",nox,nox,14341205,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",pm25,pm25,12235583,µg/m³,hourly,2,305,279,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",pm10,pm10,12235582,µg/m³,hourly,2,305,279,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",no2,no2,12235580,ppb,daily,2,302,281,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",co,co,12235578,ppb,daily,2,307,281,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",o3,o3,12235581,µg/m³,daily,2,303,280,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",so2,so2,12235585,ppb,daily,2,307,281,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",no,no,12235579,ppb,daily,1,302,281,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",nox,nox,14340861,ppb,daily,1,302,281,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",pm25,pm25,12238495,µg/m³,hourly,1,292,241,533,2025-02-19,2026-09-12,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",pm10,pm10,12238494,µg/m³,hourly,1,292,278,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",no2,no2,12238492,ppb,daily,1,292,284,576,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",co,co,12238490,ppb,daily,1,292,286,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",o3,o3,12238493,µg/m³,daily,1,292,284,576,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",so2,so2,12238497,ppb,daily,1,292,243,535,2025-02-19,2026-09-12,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",no,no,12238491,ppb,daily,1,292,284,576,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409501,Indore,"Airport Area, Indore - IMC",nox,nox,14341612,ppb,daily,1,292,286,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",pm25,pm25,12236030,µg/m³,hourly,2,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",pm10,pm10,12236029,µg/m³,hourly,2,314,281,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",no2,no2,12236027,ppb,daily,2,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",co,co,12236025,ppb,daily,2,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",o3,o3,12236028,µg/m³,daily,2,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",so2,so2,12236032,ppb,daily,2,314,281,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",no,no,12236026,ppb,daily,1,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",nox,nox,14340962,ppb,daily,1,314,282,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",pm25,pm25,12815122,µg/m³,hourly,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",pm10,pm10,12815121,µg/m³,hourly,1,211,237,448,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",no2,no2,12815119,ppb,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",co,co,12815117,ppb,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",o3,o3,12815120,µg/m³,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",so2,so2,12815124,ppb,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",no,no,12815118,ppb,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409500,Indore,"Maguda Nagar, Indore - IMC",nox,nox,14341610,ppb,daily,1,211,273,484,2025-04-18,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",pm25,pm25,12238486,µg/m³,hourly,1,289,266,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",pm10,pm10,12238485,µg/m³,hourly,1,289,267,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",no2,no2,12238483,ppb,daily,1,289,256,545,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",co,co,12238481,ppb,daily,1,289,271,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",o3,o3,12238484,µg/m³,daily,1,289,271,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",so2,so2,12238488,ppb,daily,1,289,270,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",no,no,12238482,ppb,daily,1,289,266,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409499,Indore,"Regional Park, Indore - MPPCB",nox,nox,14341607,ppb,daily,1,289,271,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",pm25,pm25,12238477,µg/m³,hourly,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",pm10,pm10,12238476,µg/m³,hourly,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",no2,no2,12238474,ppb,daily,1,275,273,548,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",co,co,12238472,ppb,daily,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",o3,o3,12238475,µg/m³,daily,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",so2,so2,12238479,ppb,daily,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",no,no,12238473,ppb,daily,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409498,Indore,"Residency Area, Indore - IMC",nox,nox,14341604,ppb,daily,1,275,281,556,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",pm25,pm25,12234850,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",pm10,pm10,12234849,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",no2,no2,12234847,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",co,co,12234845,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",o3,o3,12234848,µg/m³,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",so2,so2,12234851,ppb,daily,2,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",no,no,12234846,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",nox,nox,14341739,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",pm25,pm25,12237951,µg/m³,hourly,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",pm10,pm10,12237950,µg/m³,hourly,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",no2,no2,12237948,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",co,co,12237946,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",o3,o3,12237949,µg/m³,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",so2,so2,12237953,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",no,no,12237947,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",nox,nox,14341438,ppb,daily,1,313,288,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",pm25,pm25,12234805,µg/m³,hourly,2,312,284,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",pm10,pm10,12234804,µg/m³,hourly,2,312,284,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",no2,no2,12234802,ppb,daily,2,311,284,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",co,co,12234800,ppb,daily,2,311,284,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",o3,o3,12234803,µg/m³,daily,2,312,284,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",so2,so2,12234807,ppb,daily,2,311,284,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",no,no,12234801,ppb,daily,1,311,284,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",nox,nox,14341724,ppb,daily,1,311,284,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",pm25,pm25,12237978,µg/m³,hourly,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",pm10,pm10,12237977,µg/m³,hourly,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",no2,no2,12237975,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",co,co,12237973,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",o3,o3,12237976,µg/m³,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",so2,so2,12237980,ppb,daily,1,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",no,no,12237974,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",nox,nox,14341444,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",pm25,pm25,12237969,µg/m³,hourly,1,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",pm10,pm10,12237968,µg/m³,hourly,1,313,286,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",no2,no2,12237966,ppb,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",co,co,12237964,ppb,daily,1,313,284,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",o3,o3,12237967,µg/m³,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",so2,so2,12237971,ppb,daily,1,313,285,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",no,no,12237965,ppb,daily,1,313,285,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",nox,nox,14342232,ppb,daily,1,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",pm25,pm25,12234876,µg/m³,hourly,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",pm10,pm10,12234875,µg/m³,hourly,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",no2,no2,12234873,ppb,daily,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",co,co,12234871,ppb,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",o3,o3,12234874,µg/m³,daily,2,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",so2,so2,12234878,ppb,daily,2,312,285,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",no,no,12234872,ppb,daily,1,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",nox,nox,14341748,ppb,daily,1,312,286,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",pm25,pm25,12236012,µg/m³,hourly,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",pm10,pm10,12236011,µg/m³,hourly,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",no2,no2,12236009,ppb,daily,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",co,co,12236007,ppb,daily,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",o3,o3,12236010,µg/m³,daily,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",so2,so2,12236014,ppb,daily,2,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",no,no,12236008,ppb,daily,1,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",nox,nox,14341975,ppb,daily,1,260,282,542,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",pm25,pm25,12235994,µg/m³,hourly,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",pm10,pm10,12235993,µg/m³,hourly,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",no2,no2,12235991,ppb,daily,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",co,co,12235989,ppb,daily,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",o3,o3,12235992,µg/m³,daily,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",so2,so2,12235996,ppb,daily,2,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",no,no,12235990,ppb,daily,1,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",nox,nox,14341972,ppb,daily,1,312,218,530,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",pm25,pm25,12235878,µg/m³,hourly,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",pm10,pm10,12235877,µg/m³,hourly,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",no2,no2,12235875,ppb,daily,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",co,co,12235873,ppb,daily,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",o3,o3,12235876,µg/m³,daily,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",so2,so2,12235880,ppb,daily,2,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",no,no,12235874,ppb,daily,1,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6981,Kolkata,"Fort William, Kolkata - WBPCB",nox,nox,14341943,ppb,daily,1,268,287,555,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",pm25,pm25,12235887,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",pm10,pm10,12235886,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",no2,no2,12235884,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",co,co,12235882,ppb,daily,2,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",o3,o3,12235885,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",so2,so2,12235889,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",no,no,12235883,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",nox,nox,14341946,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",pm25,pm25,12235565,µg/m³,hourly,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",pm10,pm10,12235564,µg/m³,hourly,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",no2,no2,12235562,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",co,co,12235560,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",o3,o3,12235563,µg/m³,daily,1,314,287,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",so2,so2,12235567,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",no,no,12235561,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",nox,nox,14341860,ppb,daily,1,314,288,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",pm25,pm25,12235967,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",pm10,pm10,12235966,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",no2,no2,12235964,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",co,co,12235962,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",o3,o3,12235965,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",so2,so2,12235969,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",no,no,12235963,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",nox,nox,14341969,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",pm25,pm25,12235680,µg/m³,hourly,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",pm10,pm10,12235679,µg/m³,hourly,2,311,282,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",no2,no2,12235677,ppb,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",co,co,12235675,ppb,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",o3,o3,12235678,µg/m³,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",so2,so2,12235682,ppb,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",no,no,12235676,ppb,daily,1,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10633,Kolkata,"Victoria, Kolkata - WBPCB",nox,nox,14341881,ppb,daily,1,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",pm25,pm25,12236621,µg/m³,hourly,2,315,285,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",pm10,pm10,12236620,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",no2,no2,12236618,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",co,co,12236616,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",o3,o3,12236619,µg/m³,daily,2,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",so2,so2,12236623,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",no,no,12236617,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",nox,nox,14341047,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",pm25,pm25,12235478,µg/m³,hourly,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",pm10,pm10,12235477,µg/m³,hourly,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",no2,no2,12235475,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",co,co,12235473,ppb,daily,1,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",o3,o3,12235476,µg/m³,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",so2,so2,12235480,ppb,daily,1,315,286,601,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",no,no,12235474,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409318,Lucknow,"Central School, Lucknow - CPCB",nox,nox,14341837,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",pm25,pm25,12235985,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",pm10,pm10,12235984,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",no2,no2,12235982,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",co,co,12235980,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",o3,o3,12235983,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",so2,so2,12235987,ppb,daily,2,297,278,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",no,no,12235981,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",nox,nox,14340953,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",pm25,pm25,12236630,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",pm10,pm10,12236629,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",no2,no2,12236627,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",co,co,12236625,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",o3,o3,12236628,µg/m³,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",so2,so2,12236632,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",no,no,12236626,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",nox,nox,14342137,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",pm25,pm25,12235522,µg/m³,hourly,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",pm10,pm10,12235521,µg/m³,hourly,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",no2,no2,12235519,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",co,co,12235517,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",o3,o3,12235520,µg/m³,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",so2,so2,12235524,ppb,daily,2,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",no,no,12235518,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",nox,nox,14341851,ppb,daily,1,309,289,598,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",pm25,pm25,12235574,µg/m³,hourly,2,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",pm10,pm10,12235573,µg/m³,hourly,2,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",no2,no2,12235571,ppb,daily,2,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",co,co,12235569,ppb,daily,2,311,288,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",o3,o3,12235572,µg/m³,daily,2,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",so2,so2,12235576,ppb,daily,2,311,288,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",no,no,12235570,ppb,daily,1,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",nox,nox,14341863,ppb,daily,1,311,289,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",pm25,pm25,12708246,µg/m³,hourly,1,217,277,494,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",pm10,pm10,12708245,µg/m³,hourly,1,217,277,494,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",no2,no2,12708243,ppb,daily,1,214,275,489,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",co,co,12708241,ppb,daily,1,215,278,493,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",o3,o3,12708244,µg/m³,daily,1,216,279,495,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",so2,so2,12708248,ppb,daily,1,216,278,494,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",no,no,12708242,ppb,daily,1,214,275,489,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",nox,nox,14342047,ppb,daily,1,214,275,489,2025-04-07,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",pm25,pm25,12238375,µg/m³,hourly,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",pm10,pm10,12238374,µg/m³,hourly,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",no2,no2,12238372,ppb,daily,1,310,282,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",co,co,12238370,ppb,daily,1,310,282,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",o3,o3,12238373,µg/m³,daily,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",so2,so2,12238377,ppb,daily,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",no,no,12238371,ppb,daily,1,310,282,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",nox,nox,14341573,ppb,daily,1,310,282,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",pm25,pm25,12252658,µg/m³,hourly,2,271,223,494,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",pm10,pm10,12252657,µg/m³,hourly,2,271,223,494,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",no2,no2,12252655,ppb,daily,2,271,224,495,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",co,co,12252653,ppb,daily,2,269,231,500,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",o3,o3,12252656,µg/m³,daily,2,219,92,311,2025-02-20,2026-06-18,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",so2,so2,12252660,ppb,daily,2,270,224,494,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",no,no,12252654,ppb,daily,1,271,224,495,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6965,Mumbai,"Borivali East, Mumbai - MPCB",nox,nox,14341949,ppb,daily,1,271,224,495,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",pm25,pm25,12238567,µg/m³,hourly,1,303,289,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",pm10,pm10,12238566,µg/m³,hourly,1,303,289,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",no2,no2,12238564,ppb,daily,1,301,284,585,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",co,co,12238562,ppb,daily,1,302,286,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",o3,o3,12238565,µg/m³,daily,1,302,285,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",so2,so2,12238569,ppb,daily,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",no,no,12238563,ppb,daily,1,301,283,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409510,Mumbai,"Byculla, Mumbai - BMC",nox,nox,14341639,ppb,daily,1,304,289,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",pm25,pm25,12442196,µg/m³,hourly,2,285,289,574,2025-03-11,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",pm10,pm10,12442195,µg/m³,hourly,2,285,289,574,2025-03-11,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",no2,no2,12236408,ppb,daily,2,305,289,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",co,co,12236406,ppb,daily,2,305,289,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",o3,o3,12236409,µg/m³,daily,2,305,289,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",so2,so2,12236411,ppb,daily,2,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",no,no,12236407,ppb,daily,1,305,289,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",nox,nox,14341017,ppb,daily,1,305,289,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",pm25,pm25,12238384,µg/m³,hourly,1,311,282,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",pm10,pm10,12238383,µg/m³,hourly,1,311,282,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",no2,no2,12238381,ppb,daily,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",co,co,12238379,ppb,daily,1,310,281,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",o3,o3,12238382,µg/m³,daily,1,310,265,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",so2,so2,12238386,ppb,daily,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",no,no,12238380,ppb,daily,1,310,283,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409483,Mumbai,"Chembur, Mumbai - MPCB",nox,nox,14341576,ppb,daily,1,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",pm25,pm25,12235926,µg/m³,hourly,2,293,177,470,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",pm10,pm10,12235925,µg/m³,hourly,2,293,177,470,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",no2,no2,12235923,ppb,daily,2,279,119,398,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",co,co,12235921,ppb,daily,2,279,120,399,2025-02-19,2026-05-27,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",o3,o3,12235924,µg/m³,daily,2,280,85,365,2025-02-19,2026-10-05,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",so2,so2,12235928,ppb,daily,2,278,145,423,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",no,no,12235922,ppb,daily,1,279,119,398,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6927,Mumbai,"Colaba, Mumbai - MPCB",nox,nox,14341960,ppb,daily,1,279,119,398,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",pm25,pm25,12236385,µg/m³,hourly,1,261,285,546,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",pm10,pm10,12236384,µg/m³,hourly,1,261,285,546,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",no2,no2,12236382,ppb,daily,1,261,284,545,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",co,co,12236380,ppb,daily,1,248,285,533,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",o3,o3,12236383,µg/m³,daily,1,248,285,533,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",so2,so2,12236387,ppb,daily,1,248,285,533,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",no,no,12236381,ppb,daily,1,248,285,533,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409329,Mumbai,"Deonar, Mumbai - IITM",nox,nox,14341011,ppb,daily,1,261,285,546,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",pm25,pm25,12238603,µg/m³,hourly,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",pm10,pm10,12238602,µg/m³,hourly,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",no2,no2,12238600,ppb,daily,1,303,285,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",co,co,12238598,ppb,daily,1,303,283,586,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",o3,o3,12238601,µg/m³,daily,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",so2,so2,12238605,ppb,daily,1,303,285,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",no,no,12238599,ppb,daily,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",nox,nox,14341645,ppb,daily,1,303,286,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",pm25,pm25,12238585,µg/m³,hourly,1,303,284,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",pm10,pm10,12238584,µg/m³,hourly,1,303,281,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",no2,no2,12238582,ppb,daily,1,300,275,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",co,co,12238580,ppb,daily,1,302,283,585,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",o3,o3,12238583,µg/m³,daily,1,302,282,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",so2,so2,12238587,ppb,daily,1,301,282,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",no,no,12238581,ppb,daily,1,300,270,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",nox,nox,14342261,ppb,daily,1,305,284,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",pm25,pm25,12238411,µg/m³,hourly,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",pm10,pm10,12238410,µg/m³,hourly,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",no2,no2,12238408,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",co,co,12238406,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",o3,o3,12238409,µg/m³,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",so2,so2,12238413,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",no,no,12238407,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",nox,nox,14341585,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",pm25,pm25,12236394,µg/m³,hourly,2,91,241,332,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",pm10,pm10,12236393,µg/m³,hourly,2,300,288,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",no2,no2,12236391,ppb,daily,2,297,287,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",co,co,12236389,ppb,daily,2,300,288,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",o3,o3,12236392,µg/m³,daily,2,300,288,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",so2,so2,12236396,ppb,daily,2,300,288,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",no,no,12236390,ppb,daily,1,297,287,584,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",nox,nox,14342056,ppb,daily,1,297,286,583,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",pm25,pm25,12235834,µg/m³,hourly,2,300,251,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",pm10,pm10,12235833,µg/m³,hourly,2,300,251,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",no2,no2,12235831,ppb,daily,2,300,271,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",co,co,12235829,ppb,daily,2,300,271,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",o3,o3,12235832,µg/m³,daily,2,300,271,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",so2,so2,12289836,ppb,daily,2,272,271,543,2025-02-24,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",no,no,12235830,ppb,daily,1,300,271,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6945,Mumbai,"Kurla, Mumbai - MPCB",nox,nox,14340922,ppb,daily,1,300,271,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",pm25,pm25,12236426,µg/m³,hourly,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",pm10,pm10,12236425,µg/m³,hourly,2,313,286,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",no2,no2,12236423,ppb,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",co,co,12236421,ppb,daily,2,278,289,567,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",o3,o3,12236424,µg/m³,daily,2,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",so2,so2,12236428,ppb,daily,2,313,287,600,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",no,no,12236422,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11611,Mumbai,"Malad West, Mumbai - IITM",nox,nox,14341021,ppb,daily,1,313,289,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",pm25,pm25,12238348,µg/m³,hourly,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",pm10,pm10,12238347,µg/m³,hourly,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",no2,no2,12238345,ppb,daily,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",co,co,12238343,ppb,daily,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",o3,o3,12238346,µg/m³,daily,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",so2,so2,12238350,ppb,daily,1,315,276,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",no,no,12238344,ppb,daily,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",nox,nox,14341564,ppb,daily,1,315,280,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",pm25,pm25,12235896,µg/m³,hourly,2,280,210,490,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",pm10,pm10,12235895,µg/m³,hourly,2,280,221,501,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",no2,no2,12235893,ppb,daily,2,280,236,516,2025-02-19,2026-10-23,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",co,co,12235891,ppb,daily,2,256,3,259,2025-02-19,2026-08-02,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",o3,o3,12235894,µg/m³,daily,2,279,88,367,2025-02-19,2026-07-04,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",so2,so2,12235898,ppb,daily,2,280,247,527,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",no,no,12235892,ppb,daily,1,280,240,520,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6956,Mumbai,"Powai, Mumbai - MPCB",nox,nox,14340934,ppb,daily,1,280,240,520,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",pm25,pm25,12238594,µg/m³,hourly,1,277,283,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",pm10,pm10,12238593,µg/m³,hourly,1,278,283,561,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",no2,no2,12238591,ppb,daily,1,275,277,552,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",co,co,12238589,ppb,daily,1,277,282,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",o3,o3,12238592,µg/m³,daily,1,277,281,558,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",so2,so2,12238596,ppb,daily,1,277,282,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",no,no,12238590,ppb,daily,1,274,277,551,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409513,Mumbai,"Sewri, Mumbai - BMC",nox,nox,14342264,ppb,daily,1,282,281,563,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",pm25,pm25,12238576,µg/m³,hourly,1,307,284,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",pm10,pm10,12238575,µg/m³,hourly,1,307,283,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",no2,no2,12238573,ppb,daily,1,305,283,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",co,co,12238571,ppb,daily,1,305,283,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",o3,o3,12238574,µg/m³,daily,1,305,283,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",so2,so2,12238578,ppb,daily,1,305,283,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",no,no,12238572,ppb,daily,1,305,283,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",nox,nox,14341642,ppb,daily,1,307,283,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",pm25,pm25,12243930,µg/m³,hourly,2,253,265,518,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",pm10,pm10,12243929,µg/m³,hourly,2,253,265,518,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",no2,no2,12243927,ppb,daily,2,253,252,505,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",co,co,12243925,ppb,daily,2,253,268,521,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",o3,o3,12243928,µg/m³,daily,2,236,102,338,2025-02-19,2026-07-07,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",so2,so2,12243932,ppb,daily,2,253,246,499,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",no,no,12243926,ppb,daily,1,253,252,505,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6967,Mumbai,"Sion, Mumbai - MPCB",nox,nox,14340938,ppb,daily,1,253,267,520,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",pm25,pm25,12235914,µg/m³,hourly,1,284,226,510,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",pm10,pm10,12235913,µg/m³,hourly,1,264,250,514,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",no2,no2,12235911,ppb,daily,1,282,250,532,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",co,co,12235909,ppb,daily,1,258,251,509,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",o3,o3,12235912,µg/m³,daily,1,226,251,477,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",so2,so2,12235916,ppb,daily,1,258,249,507,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",no,no,12235910,ppb,daily,1,282,250,532,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409323,Mumbai,"Worli, Mumbai - MPCB",nox,nox,14341954,ppb,daily,1,282,250,532,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",pm25,pm25,12238213,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",pm10,pm10,12238212,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",no2,no2,12238210,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",co,co,12238208,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",o3,o3,12238211,µg/m³,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",so2,so2,12238215,ppb,daily,1,315,288,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",no,no,12238209,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",nox,nox,14341522,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",pm25,pm25,12238249,µg/m³,hourly,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",pm10,pm10,12238248,µg/m³,hourly,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",no2,no2,12238246,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",co,co,12238244,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",o3,o3,12238247,µg/m³,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",so2,so2,12238251,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",no,no,12238245,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409468,Nagpur,"Mahal, Nagpur - MPCB",nox,nox,14341534,ppb,daily,1,310,289,599,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",pm25,pm25,12235626,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",pm10,pm10,12235625,µg/m³,hourly,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",no2,no2,12235623,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",co,co,12235621,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",o3,o3,12235624,µg/m³,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",so2,so2,12235628,ppb,daily,2,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",no,no,12235622,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",nox,nox,14341875,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",pm25,pm25,12238222,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",pm10,pm10,12238221,µg/m³,hourly,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",no2,no2,12238219,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",co,co,12238217,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",o3,o3,12238220,µg/m³,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",so2,so2,12238224,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",no,no,12238218,ppb,daily,1,314,289,603,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",nox,nox,14341525,ppb,daily,1,315,289,604,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",pm25,pm25,12238330,µg/m³,hourly,1,308,287,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",pm10,pm10,12238329,µg/m³,hourly,1,308,286,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",no2,no2,12238327,ppb,daily,1,308,286,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",co,co,12238325,ppb,daily,1,308,287,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",o3,o3,12238328,µg/m³,daily,1,308,286,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",so2,so2,12238332,ppb,daily,1,308,287,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",no,no,12238326,ppb,daily,1,308,285,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",nox,nox,14341558,ppb,daily,1,308,286,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",pm25,pm25,12235905,µg/m³,hourly,2,306,283,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",pm10,pm10,12235904,µg/m³,hourly,2,306,283,589,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",no2,no2,12235902,ppb,daily,2,306,286,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",co,co,12235900,ppb,daily,2,306,93,399,2025-02-19,2026-09-16,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",o3,o3,12235903,µg/m³,daily,2,196,286,482,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",so2,so2,12235907,ppb,daily,2,306,286,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",no,no,12235901,ppb,daily,1,306,286,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",nox,nox,14340937,ppb,daily,1,306,286,592,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",pm25,pm25,12243949,µg/m³,hourly,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",pm10,pm10,12243948,µg/m³,hourly,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",no2,no2,12243946,ppb,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",co,co,12243944,ppb,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",o3,o3,12243947,µg/m³,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",so2,so2,12243951,ppb,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",no,no,12243945,ppb,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",nox,nox,14341588,ppb,daily,1,305,288,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",pm25,pm25,12238276,µg/m³,hourly,1,315,258,573,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",pm10,pm10,12238275,µg/m³,hourly,1,315,258,573,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",no2,no2,12238273,ppb,daily,1,313,256,569,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",co,co,12238271,ppb,daily,1,293,255,548,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",o3,o3,12238274,µg/m³,daily,1,313,255,568,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",so2,so2,12238278,ppb,daily,1,313,258,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",no,no,12238272,ppb,daily,1,314,256,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",nox,nox,14341543,ppb,daily,1,315,256,571,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",pm25,pm25,12238312,µg/m³,hourly,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",pm10,pm10,12238311,µg/m³,hourly,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",no2,no2,12238309,ppb,daily,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",co,co,12238307,ppb,daily,1,314,261,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",o3,o3,12238310,µg/m³,daily,1,314,261,575,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",so2,so2,12238314,ppb,daily,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",no,no,12238308,ppb,daily,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",nox,nox,14341552,ppb,daily,1,314,264,578,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",pm25,pm25,12236191,µg/m³,hourly,2,307,288,595,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",pm10,pm10,12236190,µg/m³,hourly,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",no2,no2,12236188,ppb,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",co,co,12236186,ppb,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",o3,o3,12236189,µg/m³,daily,2,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",so2,so2,12236193,ppb,daily,2,309,287,596,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",no,no,12236187,ppb,daily,1,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",nox,nox,14342014,ppb,daily,1,309,288,597,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",pm25,pm25,12236182,µg/m³,hourly,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",pm10,pm10,12236181,µg/m³,hourly,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",no2,no2,12236179,ppb,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",co,co,12236177,ppb,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",o3,o3,12236180,µg/m³,daily,2,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",so2,so2,12236184,ppb,daily,2,311,282,593,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",no,no,12236178,ppb,daily,1,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",nox,nox,14342011,ppb,daily,1,311,283,594,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",pm25,pm25,12236093,µg/m³,hourly,2,313,277,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",pm10,pm10,12236092,µg/m³,hourly,2,313,277,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",no2,no2,12236090,ppb,daily,2,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",co,co,12236088,ppb,daily,2,313,278,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",o3,o3,12236091,µg/m³,daily,2,313,277,590,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",so2,so2,12236095,ppb,daily,2,313,278,591,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",no,no,12236089,ppb,daily,1,310,277,587,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10670,Patna,"Muradpur, Patna - BSPCB",nox,nox,14341981,ppb,daily,1,310,278,588,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",pm25,pm25,12236102,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",pm10,pm10,12236101,µg/m³,hourly,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",no2,no2,12236099,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",co,co,12236097,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",o3,o3,12236100,µg/m³,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",so2,so2,12236104,ppb,daily,2,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",no,no,12236098,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",nox,nox,14341984,ppb,daily,1,315,287,602,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",pm25,pm25,12236111,µg/m³,hourly,2,280,278,558,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",pm10,pm10,12236110,µg/m³,hourly,2,280,278,558,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",no2,no2,12236108,ppb,daily,2,280,279,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",co,co,12236106,ppb,daily,2,280,279,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",o3,o3,12236109,µg/m³,daily,2,279,279,558,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",so2,so2,12236113,ppb,daily,2,280,280,560,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",no,no,12236107,ppb,daily,1,280,279,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+10697,Patna,"Samanpura, Patna - BSPCB",nox,nox,14341987,ppb,daily,1,280,279,559,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",pm25,pm25,12248370,µg/m³,hourly,1,304,270,574,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",pm10,pm10,12248369,µg/m³,hourly,1,304,263,567,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",no2,no2,12248367,ppb,daily,1,304,267,571,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",co,co,12248365,ppb,daily,1,304,270,574,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",o3,o3,12248368,µg/m³,daily,1,304,270,574,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",so2,so2,12248372,ppb,daily,1,304,269,573,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",no,no,12248366,ppb,daily,1,304,267,571,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409438,Pune,"Katraj Dairy, Pune - MPCB",nox,nox,14341456,ppb,daily,1,304,267,571,2025-02-20,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",pm25,pm25,12236463,µg/m³,hourly,2,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",pm10,pm10,12236462,µg/m³,hourly,2,276,285,561,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",no2,no2,12236460,ppb,daily,2,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",co,co,12236458,ppb,daily,2,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",o3,o3,12236461,µg/m³,daily,2,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",so2,so2,12236465,ppb,daily,2,253,286,539,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",no,no,12236459,ppb,daily,1,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",nox,nox,14341022,ppb,daily,1,276,286,562,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",pm25,pm25,12238005,µg/m³,hourly,1,281,265,546,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",pm10,pm10,12238004,µg/m³,hourly,1,288,265,553,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",no2,no2,12238002,ppb,daily,1,270,238,508,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",co,co,12238000,ppb,daily,1,270,241,511,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",o3,o3,12238003,µg/m³,daily,1,269,237,506,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",so2,so2,12238007,ppb,daily,1,269,241,510,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",no,no,12238001,ppb,daily,1,272,242,514,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",nox,nox,14341459,ppb,daily,1,310,260,570,2025-02-19,2026-10-29,confirmed,both_years_most_records_then_first_listed

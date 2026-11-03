@@ -1,0 +1,99 @@
+{
+  "run_started_utc": "2026-11-02T08:10:06+00:00",
+  "run_finished_utc": "2026-11-02T08:59:17+00:00",
+  "dry_run": false,
+  "api_calls_this_run": 1799,
+  "funnel": {
+    "1_india_locations": 775,
+    "2_list_all_8_pollutants": 542,
+    "3_active_last_90_days_and_all_8": 507,
+    "4_in_15_project_cities": 143,
+    "5_final_locations_all_8_pollutants_both_years": 134,
+    "5_excluded_locations": 9,
+    "5_pending_locations": 0,
+    "5_provisional_sensor_selections": 0,
+    "6_weather_sensors": 530
+  },
+  "rules": {
+    "country": "IN",
+    "active_within_days": 90,
+    "active_cutoff_utc": "2026-08-04T08:10:06+00:00",
+    "cities": [
+      "Delhi",
+      "Mumbai",
+      "Hyderabad",
+      "Bengaluru",
+      "Ahmedabad",
+      "Kolkata",
+      "Chennai",
+      "Jaipur",
+      "Lucknow",
+      "Navi Mumbai",
+      "Indore",
+      "Patna",
+      "Nagpur",
+      "Guwahati",
+      "Pune"
+    ],
+    "city_aliases": {
+      "New Delhi": "Delhi"
+    },
+    "pollutants": {
+      "pm25": [
+        "pm2.5",
+        "pm25"
+      ],
+      "pm10": [
+        "pm10"
+      ],
+      "no2": [
+        "no2"
+      ],
+      "co": [
+        "co"
+      ],
+      "o3": [
+        "o3"
+      ],
+      "so2": [
+        "so2"
+      ],
+      "no": [
+        "no"
+      ],
+      "nox": [
+        "nox"
+      ]
+    },
+    "sensor_check_window": [
+      "2025-02-19",
+      "2026-10-29"
+    ],
+    "sensor_selection": "records in both 2025 and 2026; most total records; ties -> first listed",
+    "weather_parameters": [
+      "temperature",
+      "relativehumidity",
+      "wind_speed",
+      "wind_direction"
+    ]
+  },
+  "config_complete": true,
+  "pending_location_ids": [],
+  "failed_sensor_checks": {},
+  "failed_weather_discovery": [
+    {
+      "location_id": 42240,
+      "error": "GET /locations/42240/sensors failed after 6 tries: HTTP 500"
+    }
+  ],
+  "previous_testing_notebook_reference": {
+    "india_locations": 775,
+    "all_8_pollutants": 542,
+    "active_and_all_8": 508,
+    "in_15_cities": 143,
+    "final_locations": 133,
+    "pollution_sensors": 1064,
+    "weather_sensors": 523,
+    "note": "reference only, not assertions"
+  }
+}

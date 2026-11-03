@@ -1,0 +1,531 @@
+location_id,city,location_name,parameter,sensor_id,unit,granularity,n_candidate_sensors,discovery_source
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",temperature,12236561,c,daily,1,location_sensors_endpoint
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",relativehumidity,12236559,%,daily,1,location_sensors_endpoint
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",wind_speed,14342127,m/s,hourly,1,location_sensors_endpoint
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",wind_direction,14342126,deg,hourly,1,location_sensors_endpoint
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",temperature,12236534,c,daily,1,location_sensors_endpoint
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",relativehumidity,12236532,%,daily,1,location_sensors_endpoint
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",wind_speed,14342118,m/s,hourly,1,location_sensors_endpoint
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",wind_direction,14342117,deg,hourly,1,location_sensors_endpoint
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",temperature,12235674,c,daily,1,location_sensors_endpoint
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",relativehumidity,12235672,%,daily,1,location_sensors_endpoint
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",wind_speed,14340878,m/s,hourly,1,location_sensors_endpoint
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",wind_direction,14340877,deg,hourly,1,location_sensors_endpoint
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",temperature,12236552,c,daily,1,location_sensors_endpoint
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",relativehumidity,12236550,%,daily,1,location_sensors_endpoint
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",wind_speed,14342124,m/s,hourly,1,location_sensors_endpoint
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",wind_direction,14342123,deg,hourly,1,location_sensors_endpoint
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",temperature,12236543,c,daily,1,location_sensors_endpoint
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",relativehumidity,12236541,%,daily,1,location_sensors_endpoint
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",wind_speed,14342121,m/s,hourly,1,location_sensors_endpoint
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",wind_direction,14342120,deg,hourly,1,location_sensors_endpoint
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",temperature,12236570,c,daily,1,location_sensors_endpoint
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",relativehumidity,12236568,%,daily,1,location_sensors_endpoint
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",wind_speed,14341040,m/s,hourly,1,location_sensors_endpoint
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",wind_direction,14341039,deg,hourly,1,location_sensors_endpoint
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",temperature,12236579,c,daily,1,location_sensors_endpoint
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",relativehumidity,12236577,%,daily,1,location_sensors_endpoint
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",wind_speed,14342130,m/s,hourly,1,location_sensors_endpoint
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",wind_direction,14342129,deg,hourly,1,location_sensors_endpoint
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",temperature,12236588,c,daily,1,location_sensors_endpoint
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",relativehumidity,12236586,%,daily,1,location_sensors_endpoint
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",wind_speed,14342133,m/s,hourly,1,location_sensors_endpoint
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",wind_direction,14342132,deg,hourly,1,location_sensors_endpoint
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",temperature,12235364,c,daily,1,location_sensors_endpoint
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",relativehumidity,12235362,%,daily,1,location_sensors_endpoint
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",wind_speed,14341818,m/s,hourly,1,location_sensors_endpoint
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",wind_direction,14341817,deg,hourly,1,location_sensors_endpoint
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",temperature,14406997,c,daily,1,location_sensors_endpoint
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",relativehumidity,14753588,%,daily,1,location_sensors_endpoint
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",wind_speed,14753590,m/s,hourly,1,location_sensors_endpoint
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",wind_direction,14753589,deg,hourly,1,location_sensors_endpoint
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",temperature,12235243,c,daily,1,location_sensors_endpoint
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",relativehumidity,12235241,%,daily,1,location_sensors_endpoint
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",wind_speed,14340795,m/s,hourly,1,location_sensors_endpoint
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",wind_direction,14340794,deg,hourly,1,location_sensors_endpoint
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",temperature,12235252,c,daily,1,location_sensors_endpoint
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",relativehumidity,12235250,%,daily,1,location_sensors_endpoint
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",wind_speed,14340798,m/s,hourly,1,location_sensors_endpoint
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",wind_direction,14340797,deg,hourly,1,location_sensors_endpoint
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",temperature,12235261,c,daily,1,location_sensors_endpoint
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",relativehumidity,12235259,%,daily,1,location_sensors_endpoint
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",wind_speed,14340801,m/s,hourly,1,location_sensors_endpoint
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",wind_direction,14340800,deg,hourly,1,location_sensors_endpoint
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",temperature,12235270,c,daily,1,location_sensors_endpoint
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",relativehumidity,12235268,%,daily,1,location_sensors_endpoint
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",wind_speed,14340804,m/s,hourly,1,location_sensors_endpoint
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",wind_direction,14340803,deg,hourly,1,location_sensors_endpoint
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",temperature,12243011,c,daily,1,location_sensors_endpoint
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",relativehumidity,12243009,%,daily,1,location_sensors_endpoint
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",wind_speed,14342237,m/s,hourly,1,location_sensors_endpoint
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",wind_direction,14342236,deg,hourly,1,location_sensors_endpoint
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",temperature,12237603,c,daily,1,location_sensors_endpoint
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",relativehumidity,12237601,%,daily,1,location_sensors_endpoint
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",wind_speed,14341351,m/s,hourly,1,location_sensors_endpoint
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",wind_direction,14341350,deg,hourly,1,location_sensors_endpoint
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",temperature,12235373,c,daily,1,location_sensors_endpoint
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",relativehumidity,12235371,%,daily,1,location_sensors_endpoint
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",wind_speed,14340831,m/s,hourly,1,location_sensors_endpoint
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",wind_direction,14340830,deg,hourly,1,location_sensors_endpoint
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",temperature,12237648,c,daily,1,location_sensors_endpoint
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",relativehumidity,12237646,%,daily,1,location_sensors_endpoint
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",wind_speed,14341357,m/s,hourly,1,location_sensors_endpoint
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",wind_direction,14341356,deg,hourly,1,location_sensors_endpoint
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",temperature,12235288,c,daily,1,location_sensors_endpoint
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",relativehumidity,12235286,%,daily,1,location_sensors_endpoint
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",wind_speed,14340807,m/s,hourly,1,location_sensors_endpoint
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",wind_direction,14340806,deg,hourly,1,location_sensors_endpoint
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",temperature,12236311,c,daily,1,location_sensors_endpoint
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",relativehumidity,12236309,%,daily,1,location_sensors_endpoint
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",wind_speed,14341000,m/s,hourly,1,location_sensors_endpoint
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",wind_direction,14340999,deg,hourly,1,location_sensors_endpoint
+10780,Chennai,"Manali Village, Chennai - TNPCB",temperature,12235799,c,daily,1,location_sensors_endpoint
+10780,Chennai,"Manali Village, Chennai - TNPCB",relativehumidity,12235797,%,daily,1,location_sensors_endpoint
+10780,Chennai,"Manali Village, Chennai - TNPCB",wind_speed,14340915,m/s,hourly,1,location_sensors_endpoint
+10780,Chennai,"Manali Village, Chennai - TNPCB",wind_direction,14340914,deg,hourly,1,location_sensors_endpoint
+2586,Chennai,"Manali, Chennai - CPCB",temperature,12235656,c,daily,1,location_sensors_endpoint
+2586,Chennai,"Manali, Chennai - CPCB",relativehumidity,12235654,%,daily,1,location_sensors_endpoint
+2586,Chennai,"Manali, Chennai - CPCB",wind_speed,14340872,m/s,hourly,1,location_sensors_endpoint
+2586,Chennai,"Manali, Chennai - CPCB",wind_direction,14340871,deg,hourly,1,location_sensors_endpoint
+12046,Chennai,"Perungudi, Chennai - TNPCB",temperature,12236293,c,daily,1,location_sensors_endpoint
+12046,Chennai,"Perungudi, Chennai - TNPCB",relativehumidity,12236291,%,daily,1,location_sensors_endpoint
+12046,Chennai,"Perungudi, Chennai - TNPCB",wind_speed,14340994,m/s,hourly,1,location_sensors_endpoint
+12046,Chennai,"Perungudi, Chennai - TNPCB",wind_direction,14340993,deg,hourly,1,location_sensors_endpoint
+11578,Chennai,"Royapuram, Chennai - TNPCB",temperature,12236302,c,daily,1,location_sensors_endpoint
+11578,Chennai,"Royapuram, Chennai - TNPCB",relativehumidity,12236300,%,daily,1,location_sensors_endpoint
+11578,Chennai,"Royapuram, Chennai - TNPCB",wind_speed,14340997,m/s,hourly,1,location_sensors_endpoint
+11578,Chennai,"Royapuram, Chennai - TNPCB",wind_direction,14340996,deg,hourly,1,location_sensors_endpoint
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",temperature,12235534,c,daily,1,location_sensors_endpoint
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",relativehumidity,12235532,%,daily,1,location_sensors_endpoint
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",wind_speed,14340854,m/s,hourly,1,location_sensors_endpoint
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",wind_direction,14340853,deg,hourly,1,location_sensors_endpoint
+6932,Delhi,"Alipur, Delhi - DPCC",temperature,12235701,c,daily,1,location_sensors_endpoint
+6932,Delhi,"Alipur, Delhi - DPCC",relativehumidity,12235699,%,daily,1,location_sensors_endpoint
+6932,Delhi,"Alipur, Delhi - DPCC",wind_speed,14340884,m/s,hourly,1,location_sensors_endpoint
+6932,Delhi,"Alipur, Delhi - DPCC",wind_direction,14340883,deg,hourly,1,location_sensors_endpoint
+235,Delhi,"Anand Vihar, New Delhi - DPCC",temperature,12235613,c,daily,1,location_sensors_endpoint
+235,Delhi,"Anand Vihar, New Delhi - DPCC",relativehumidity,12235611,%,daily,1,location_sensors_endpoint
+235,Delhi,"Anand Vihar, New Delhi - DPCC",wind_speed,14340866,m/s,hourly,1,location_sensors_endpoint
+235,Delhi,"Anand Vihar, New Delhi - DPCC",wind_direction,14340865,deg,hourly,1,location_sensors_endpoint
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",temperature,12235005,c,daily,1,location_sensors_endpoint
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",relativehumidity,12235003,%,daily,1,location_sensors_endpoint
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",wind_speed,14340739,m/s,hourly,1,location_sensors_endpoint
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",wind_direction,14340738,deg,hourly,1,location_sensors_endpoint
+8472,Delhi,"Bawana, Delhi - DPCC",temperature,12235297,c,daily,1,location_sensors_endpoint
+8472,Delhi,"Bawana, Delhi - DPCC",relativehumidity,12235295,%,daily,1,location_sensors_endpoint
+8472,Delhi,"Bawana, Delhi - DPCC",wind_speed,14340810,m/s,hourly,1,location_sensors_endpoint
+8472,Delhi,"Bawana, Delhi - DPCC",wind_direction,14340809,deg,hourly,1,location_sensors_endpoint
+11603,Delhi,"Chandni Chowk, Delhi - IITM",temperature,12236364,c,daily,1,location_sensors_endpoint
+11603,Delhi,"Chandni Chowk, Delhi - IITM",relativehumidity,12236362,%,daily,1,location_sensors_endpoint
+11603,Delhi,"Chandni Chowk, Delhi - IITM",wind_speed,14342052,m/s,hourly,1,location_sensors_endpoint
+11603,Delhi,"Chandni Chowk, Delhi - IITM",wind_direction,14342051,deg,hourly,1,location_sensors_endpoint
+5626,Delhi,"DTU, New Delhi - CPCB",temperature,12234763,c,daily,1,location_sensors_endpoint
+5626,Delhi,"DTU, New Delhi - CPCB",relativehumidity,12234761,%,daily,1,location_sensors_endpoint
+5626,Delhi,"DTU, New Delhi - CPCB",wind_speed,14340706,m/s,hourly,1,location_sensors_endpoint
+5626,Delhi,"DTU, New Delhi - CPCB",wind_direction,14340705,deg,hourly,1,location_sensors_endpoint
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",temperature,12235014,c,daily,1,location_sensors_endpoint
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",relativehumidity,12235012,%,daily,1,location_sensors_endpoint
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",wind_speed,14340742,m/s,hourly,1,location_sensors_endpoint
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",wind_direction,14340741,deg,hourly,1,location_sensors_endpoint
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",temperature,12235023,c,daily,1,location_sensors_endpoint
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",relativehumidity,12235021,%,daily,1,location_sensors_endpoint
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",wind_speed,14340745,m/s,hourly,1,location_sensors_endpoint
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",wind_direction,14340744,deg,hourly,1,location_sensors_endpoint
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",temperature,12234738,c,daily,1,location_sensors_endpoint
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",relativehumidity,12234736,%,daily,1,location_sensors_endpoint
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",wind_speed,14341693,m/s,hourly,1,location_sensors_endpoint
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",wind_direction,14341691,deg,hourly,1,location_sensors_endpoint
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",temperature,12235032,c,daily,1,location_sensors_endpoint
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",relativehumidity,12235030,%,daily,1,location_sensors_endpoint
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",wind_speed,14340748,m/s,hourly,1,location_sensors_endpoint
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",wind_direction,14340747,deg,hourly,1,location_sensors_endpoint
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",temperature,12235041,c,daily,1,location_sensors_endpoint
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",relativehumidity,12235039,%,daily,1,location_sensors_endpoint
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",wind_speed,14340751,m/s,hourly,1,location_sensors_endpoint
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",wind_direction,14340750,deg,hourly,1,location_sensors_endpoint
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",temperature,12235050,c,daily,1,location_sensors_endpoint
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",relativehumidity,12235048,%,daily,1,location_sensors_endpoint
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",wind_speed,14340754,m/s,hourly,1,location_sensors_endpoint
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",wind_direction,14340753,deg,hourly,1,location_sensors_endpoint
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",temperature,12234781,c,daily,1,location_sensors_endpoint
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",relativehumidity,12234779,%,daily,1,location_sensors_endpoint
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",wind_speed,14340712,m/s,hourly,1,location_sensors_endpoint
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",wind_direction,14340711,deg,hourly,1,location_sensors_endpoint
+10486,Delhi,"Mundka, Delhi - DPCC",temperature,12235306,c,daily,1,location_sensors_endpoint
+10486,Delhi,"Mundka, Delhi - DPCC",relativehumidity,12235304,%,daily,1,location_sensors_endpoint
+10486,Delhi,"Mundka, Delhi - DPCC",wind_speed,14340813,m/s,hourly,1,location_sensors_endpoint
+10486,Delhi,"Mundka, Delhi - DPCC",wind_direction,14340812,deg,hourly,1,location_sensors_endpoint
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",temperature,12234747,c,daily,1,location_sensors_endpoint
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",relativehumidity,12234745,%,daily,1,location_sensors_endpoint
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",wind_speed,14341692,m/s,hourly,1,location_sensors_endpoint
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",wind_direction,14341690,deg,hourly,1,location_sensors_endpoint
+10488,Delhi,"Najafgarh, Delhi - DPCC",temperature,12235068,c,daily,1,location_sensors_endpoint
+10488,Delhi,"Najafgarh, Delhi - DPCC",relativehumidity,12235066,%,daily,1,location_sensors_endpoint
+10488,Delhi,"Najafgarh, Delhi - DPCC",wind_speed,14340760,m/s,hourly,1,location_sensors_endpoint
+10488,Delhi,"Najafgarh, Delhi - DPCC",wind_direction,14340759,deg,hourly,1,location_sensors_endpoint
+10485,Delhi,"Narela, Delhi - DPCC",temperature,12235059,c,daily,1,location_sensors_endpoint
+10485,Delhi,"Narela, Delhi - DPCC",relativehumidity,12235057,%,daily,1,location_sensors_endpoint
+10485,Delhi,"Narela, Delhi - DPCC",wind_speed,14340757,m/s,hourly,1,location_sensors_endpoint
+10485,Delhi,"Narela, Delhi - DPCC",wind_direction,14340756,deg,hourly,1,location_sensors_endpoint
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",temperature,12235086,c,daily,1,location_sensors_endpoint
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",relativehumidity,12235084,%,daily,1,location_sensors_endpoint
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",wind_speed,14340765,m/s,hourly,1,location_sensors_endpoint
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",wind_direction,14341775,deg,hourly,1,location_sensors_endpoint
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",temperature,12235077,c,daily,1,location_sensors_endpoint
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",relativehumidity,12235075,%,daily,1,location_sensors_endpoint
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",wind_speed,14340763,m/s,hourly,1,location_sensors_endpoint
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",wind_direction,14340762,deg,hourly,1,location_sensors_endpoint
+6960,Delhi,"Patparganj, Delhi - DPCC",temperature,12235104,c,daily,1,location_sensors_endpoint
+6960,Delhi,"Patparganj, Delhi - DPCC",relativehumidity,12235102,%,daily,1,location_sensors_endpoint
+6960,Delhi,"Patparganj, Delhi - DPCC",wind_speed,14340771,m/s,hourly,1,location_sensors_endpoint
+6960,Delhi,"Patparganj, Delhi - DPCC",wind_direction,14340770,deg,hourly,1,location_sensors_endpoint
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",temperature,12234799,c,daily,1,location_sensors_endpoint
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",relativehumidity,12234797,%,daily,1,location_sensors_endpoint
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",wind_speed,14340718,m/s,hourly,1,location_sensors_endpoint
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",wind_direction,14340717,deg,hourly,1,location_sensors_endpoint
+6356,Delhi,"Pusa, Delhi - DPCC",temperature,12235324,c,daily,1,location_sensors_endpoint
+6356,Delhi,"Pusa, Delhi - DPCC",relativehumidity,12235322,%,daily,1,location_sensors_endpoint
+6356,Delhi,"Pusa, Delhi - DPCC",wind_speed,14340819,m/s,hourly,1,location_sensors_endpoint
+6356,Delhi,"Pusa, Delhi - DPCC",wind_direction,14340818,deg,hourly,1,location_sensors_endpoint
+17,Delhi,"R K Puram, Delhi - DPCC",temperature,12234790,c,daily,1,location_sensors_endpoint
+17,Delhi,"R K Puram, Delhi - DPCC",relativehumidity,12234788,%,daily,1,location_sensors_endpoint
+17,Delhi,"R K Puram, Delhi - DPCC",wind_speed,14340715,m/s,hourly,1,location_sensors_endpoint
+17,Delhi,"R K Puram, Delhi - DPCC",wind_direction,14340714,deg,hourly,1,location_sensors_endpoint
+10831,Delhi,"Rohini, Delhi - DPCC",temperature,12235095,c,daily,1,location_sensors_endpoint
+10831,Delhi,"Rohini, Delhi - DPCC",relativehumidity,12235093,%,daily,1,location_sensors_endpoint
+10831,Delhi,"Rohini, Delhi - DPCC",wind_speed,14340768,m/s,hourly,1,location_sensors_endpoint
+10831,Delhi,"Rohini, Delhi - DPCC",wind_direction,14340767,deg,hourly,1,location_sensors_endpoint
+5630,Delhi,"Shadipur, Delhi - CPCB",temperature,12234729,c,daily,1,location_sensors_endpoint
+5630,Delhi,"Shadipur, Delhi - CPCB",relativehumidity,12234727,%,daily,1,location_sensors_endpoint
+5630,Delhi,"Shadipur, Delhi - CPCB",wind_speed,14341723,m/s,hourly,1,location_sensors_endpoint
+5630,Delhi,"Shadipur, Delhi - CPCB",wind_direction,14341722,deg,hourly,1,location_sensors_endpoint
+5586,Delhi,"Sirifort, Delhi - CPCB",temperature,12234772,c,daily,1,location_sensors_endpoint
+5586,Delhi,"Sirifort, Delhi - CPCB",relativehumidity,12234770,%,daily,1,location_sensors_endpoint
+5586,Delhi,"Sirifort, Delhi - CPCB",wind_speed,14340709,m/s,hourly,1,location_sensors_endpoint
+5586,Delhi,"Sirifort, Delhi - CPCB",wind_direction,14340708,deg,hourly,1,location_sensors_endpoint
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",temperature,12235113,c,daily,1,location_sensors_endpoint
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",relativehumidity,12235111,%,daily,1,location_sensors_endpoint
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",wind_speed,14340773,m/s,hourly,1,location_sensors_endpoint
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",wind_direction,14341776,deg,hourly,1,location_sensors_endpoint
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",temperature,12235315,c,daily,1,location_sensors_endpoint
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",relativehumidity,12235313,%,daily,1,location_sensors_endpoint
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",wind_speed,14340816,m/s,hourly,1,location_sensors_endpoint
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",wind_direction,14340815,deg,hourly,1,location_sensors_endpoint
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",temperature,12235136,c,daily,1,location_sensors_endpoint
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",relativehumidity,12235134,%,daily,1,location_sensors_endpoint
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",wind_speed,14340780,m/s,hourly,1,location_sensors_endpoint
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",wind_direction,14340779,deg,hourly,1,location_sensors_endpoint
+8915,Delhi,"Wazirpur, Delhi - DPCC",temperature,12235127,c,daily,1,location_sensors_endpoint
+8915,Delhi,"Wazirpur, Delhi - DPCC",relativehumidity,12235125,%,daily,1,location_sensors_endpoint
+8915,Delhi,"Wazirpur, Delhi - DPCC",wind_speed,14340777,m/s,hourly,1,location_sensors_endpoint
+8915,Delhi,"Wazirpur, Delhi - DPCC",wind_direction,14340776,deg,hourly,1,location_sensors_endpoint
+3409360,Guwahati,"IITG, Guwahati - PCBA",temperature,12237370,c,daily,1,location_sensors_endpoint
+3409360,Guwahati,"IITG, Guwahati - PCBA",relativehumidity,12237368,%,daily,1,location_sensors_endpoint
+3409360,Guwahati,"IITG, Guwahati - PCBA",wind_speed,14341283,m/s,hourly,1,location_sensors_endpoint
+3409360,Guwahati,"IITG, Guwahati - PCBA",wind_direction,14341282,deg,hourly,1,location_sensors_endpoint
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",temperature,12237621,c,daily,1,location_sensors_endpoint
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",relativehumidity,12237619,%,daily,1,location_sensors_endpoint
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",wind_speed,14342206,m/s,hourly,1,location_sensors_endpoint
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",wind_direction,14342205,deg,hourly,1,location_sensors_endpoint
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",relativehumidity,17276890,%,daily,1,location_list_fallback
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",wind_speed,14341028,m/s,hourly,1,location_list_fallback
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",wind_direction,14341027,deg,hourly,1,location_list_fallback
+10903,Guwahati,"Railway Colony, Guwahati - APCB",temperature,12235764,c,daily,1,location_sensors_endpoint
+10903,Guwahati,"Railway Colony, Guwahati - APCB",relativehumidity,12235762,%,daily,1,location_sensors_endpoint
+10903,Guwahati,"Railway Colony, Guwahati - APCB",wind_speed,14340904,m/s,hourly,1,location_sensors_endpoint
+10903,Guwahati,"Railway Colony, Guwahati - APCB",wind_direction,14340903,deg,hourly,1,location_sensors_endpoint
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",temperature,12235403,c,daily,1,location_sensors_endpoint
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",relativehumidity,12235401,%,daily,1,location_sensors_endpoint
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_speed,14340835,m/s,hourly,1,location_sensors_endpoint
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",wind_direction,14340834,deg,hourly,1,location_sensors_endpoint
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",temperature,12242124,c,daily,1,location_sensors_endpoint
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",relativehumidity,12242122,%,daily,1,location_sensors_endpoint
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",wind_speed,14340847,m/s,hourly,1,location_sensors_endpoint
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",wind_direction,14340846,deg,hourly,1,location_sensors_endpoint
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",temperature,12237101,c,daily,1,location_sensors_endpoint
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",relativehumidity,12237099,%,daily,1,location_sensors_endpoint
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",wind_speed,14341204,m/s,hourly,1,location_sensors_endpoint
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",wind_direction,14341203,deg,hourly,1,location_sensors_endpoint
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",temperature,12235412,c,daily,1,location_sensors_endpoint
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",relativehumidity,12235410,%,daily,1,location_sensors_endpoint
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",wind_speed,14340838,m/s,hourly,1,location_sensors_endpoint
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",wind_direction,14340837,deg,hourly,1,location_sensors_endpoint
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",temperature,12235508,c,daily,1,location_sensors_endpoint
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",relativehumidity,12235506,%,daily,1,location_sensors_endpoint
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",wind_speed,14341847,m/s,hourly,1,location_sensors_endpoint
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",wind_direction,14341846,deg,hourly,1,location_sensors_endpoint
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",temperature,12237110,c,daily,1,location_sensors_endpoint
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",relativehumidity,12237108,%,daily,1,location_sensors_endpoint
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",wind_speed,14342159,m/s,hourly,1,location_sensors_endpoint
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",wind_direction,14342158,deg,hourly,1,location_sensors_endpoint
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",temperature,12237164,c,daily,1,location_sensors_endpoint
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",relativehumidity,12237162,%,daily,1,location_sensors_endpoint
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",wind_speed,14341225,m/s,hourly,1,location_sensors_endpoint
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",wind_direction,14341224,deg,hourly,1,location_sensors_endpoint
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",temperature,12237128,c,daily,1,location_sensors_endpoint
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",relativehumidity,12237126,%,daily,1,location_sensors_endpoint
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",wind_speed,14341210,m/s,hourly,1,location_sensors_endpoint
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",wind_direction,14341209,deg,hourly,1,location_sensors_endpoint
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",temperature,12237137,c,daily,1,location_sensors_endpoint
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",relativehumidity,12237135,%,daily,1,location_sensors_endpoint
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_speed,14341213,m/s,hourly,1,location_sensors_endpoint
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",wind_direction,14341212,deg,hourly,1,location_sensors_endpoint
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",temperature,12237092,c,daily,1,location_sensors_endpoint
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",relativehumidity,12237090,%,daily,1,location_sensors_endpoint
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",wind_speed,14341201,m/s,hourly,1,location_sensors_endpoint
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",wind_direction,14341200,deg,hourly,1,location_sensors_endpoint
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",temperature,12242167,c,daily,1,location_sensors_endpoint
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",relativehumidity,12242165,%,daily,1,location_sensors_endpoint
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",wind_speed,14341219,m/s,hourly,1,location_sensors_endpoint
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",wind_direction,14341218,deg,hourly,1,location_sensors_endpoint
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",temperature,12237119,c,daily,1,location_sensors_endpoint
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",relativehumidity,12237117,%,daily,1,location_sensors_endpoint
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",wind_speed,14341207,m/s,hourly,1,location_sensors_endpoint
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",wind_direction,14341206,deg,hourly,1,location_sensors_endpoint
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",temperature,12235586,c,daily,1,location_sensors_endpoint
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",relativehumidity,12235584,%,daily,1,location_sensors_endpoint
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",wind_speed,14340863,m/s,hourly,1,location_sensors_endpoint
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",wind_direction,14340862,deg,hourly,1,location_sensors_endpoint
+3409501,Indore,"Airport Area, Indore - IMC",temperature,12238498,c,daily,1,location_sensors_endpoint
+3409501,Indore,"Airport Area, Indore - IMC",relativehumidity,12238496,%,daily,1,location_sensors_endpoint
+3409501,Indore,"Airport Area, Indore - IMC",wind_speed,14341614,m/s,hourly,1,location_sensors_endpoint
+3409501,Indore,"Airport Area, Indore - IMC",wind_direction,14341613,deg,hourly,1,location_sensors_endpoint
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",temperature,12236033,c,daily,1,location_sensors_endpoint
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",relativehumidity,12236031,%,daily,1,location_sensors_endpoint
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",wind_speed,14340964,m/s,hourly,1,location_sensors_endpoint
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",wind_direction,14340963,deg,hourly,1,location_sensors_endpoint
+3409500,Indore,"Maguda Nagar, Indore - IMC",temperature,12815125,c,daily,1,location_sensors_endpoint
+3409500,Indore,"Maguda Nagar, Indore - IMC",relativehumidity,12815123,%,daily,1,location_sensors_endpoint
+3409500,Indore,"Maguda Nagar, Indore - IMC",wind_direction,14341611,deg,hourly,1,location_sensors_endpoint
+3409499,Indore,"Regional Park, Indore - MPPCB",temperature,12238489,c,daily,1,location_sensors_endpoint
+3409499,Indore,"Regional Park, Indore - MPPCB",relativehumidity,12238487,%,daily,1,location_sensors_endpoint
+3409499,Indore,"Regional Park, Indore - MPPCB",wind_speed,14341609,m/s,hourly,1,location_sensors_endpoint
+3409499,Indore,"Regional Park, Indore - MPPCB",wind_direction,14341608,deg,hourly,1,location_sensors_endpoint
+3409498,Indore,"Residency Area, Indore - IMC",temperature,12238480,c,daily,1,location_sensors_endpoint
+3409498,Indore,"Residency Area, Indore - IMC",relativehumidity,12238478,%,daily,1,location_sensors_endpoint
+3409498,Indore,"Residency Area, Indore - IMC",wind_speed,14341606,m/s,hourly,1,location_sensors_endpoint
+3409498,Indore,"Residency Area, Indore - IMC",wind_direction,14341605,deg,hourly,1,location_sensors_endpoint
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",temperature,12234852,c,daily,1,location_sensors_endpoint
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",relativehumidity,15705691,%,daily,1,location_sensors_endpoint
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",wind_speed,14341741,m/s,hourly,1,location_sensors_endpoint
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",wind_direction,14341740,deg,hourly,1,location_sensors_endpoint
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",temperature,12237954,c,daily,1,location_sensors_endpoint
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",relativehumidity,12237952,%,daily,1,location_sensors_endpoint
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",wind_speed,14341440,m/s,hourly,1,location_sensors_endpoint
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",wind_direction,14341439,deg,hourly,1,location_sensors_endpoint
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",temperature,12234808,c,daily,1,location_sensors_endpoint
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",relativehumidity,12234806,%,daily,1,location_sensors_endpoint
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",wind_speed,14341726,m/s,hourly,1,location_sensors_endpoint
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",wind_direction,14341725,deg,hourly,1,location_sensors_endpoint
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",temperature,12237981,c,daily,1,location_sensors_endpoint
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",relativehumidity,12237979,%,daily,1,location_sensors_endpoint
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",wind_speed,14341446,m/s,hourly,1,location_sensors_endpoint
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",wind_direction,14341445,deg,hourly,1,location_sensors_endpoint
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",temperature,12237972,c,daily,1,location_sensors_endpoint
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",relativehumidity,12237970,%,daily,1,location_sensors_endpoint
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",wind_speed,14342234,m/s,hourly,1,location_sensors_endpoint
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",wind_direction,14342233,deg,hourly,1,location_sensors_endpoint
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",temperature,12234879,c,daily,1,location_sensors_endpoint
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",relativehumidity,12234877,%,daily,1,location_sensors_endpoint
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",wind_speed,14341750,m/s,hourly,1,location_sensors_endpoint
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",wind_direction,14341749,deg,hourly,1,location_sensors_endpoint
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",temperature,12236015,c,daily,1,location_sensors_endpoint
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",relativehumidity,12236013,%,daily,1,location_sensors_endpoint
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",wind_speed,14341977,m/s,hourly,1,location_sensors_endpoint
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",wind_direction,14341976,deg,hourly,1,location_sensors_endpoint
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",temperature,12235997,c,daily,1,location_sensors_endpoint
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",relativehumidity,12235995,%,daily,1,location_sensors_endpoint
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",wind_speed,14341974,m/s,hourly,1,location_sensors_endpoint
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",wind_direction,14341973,deg,hourly,1,location_sensors_endpoint
+6981,Kolkata,"Fort William, Kolkata - WBPCB",temperature,12235881,c,daily,1,location_sensors_endpoint
+6981,Kolkata,"Fort William, Kolkata - WBPCB",relativehumidity,12235879,%,daily,1,location_sensors_endpoint
+6981,Kolkata,"Fort William, Kolkata - WBPCB",wind_speed,14341945,m/s,hourly,1,location_sensors_endpoint
+6981,Kolkata,"Fort William, Kolkata - WBPCB",wind_direction,14341944,deg,hourly,1,location_sensors_endpoint
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",temperature,12235890,c,daily,1,location_sensors_endpoint
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",relativehumidity,12235888,%,daily,1,location_sensors_endpoint
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",wind_speed,14341948,m/s,hourly,1,location_sensors_endpoint
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",wind_direction,14341947,deg,hourly,1,location_sensors_endpoint
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",temperature,12235568,c,daily,1,location_sensors_endpoint
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",relativehumidity,12235566,%,daily,1,location_sensors_endpoint
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",wind_speed,14341862,m/s,hourly,1,location_sensors_endpoint
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",wind_direction,14341861,deg,hourly,1,location_sensors_endpoint
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",temperature,12235970,c,daily,1,location_sensors_endpoint
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",relativehumidity,12235968,%,daily,1,location_sensors_endpoint
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",wind_speed,14341971,m/s,hourly,1,location_sensors_endpoint
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",wind_direction,14341970,deg,hourly,1,location_sensors_endpoint
+10633,Kolkata,"Victoria, Kolkata - WBPCB",temperature,12235683,c,daily,1,location_sensors_endpoint
+10633,Kolkata,"Victoria, Kolkata - WBPCB",relativehumidity,12235681,%,daily,1,location_sensors_endpoint
+10633,Kolkata,"Victoria, Kolkata - WBPCB",wind_speed,14341883,m/s,hourly,1,location_sensors_endpoint
+10633,Kolkata,"Victoria, Kolkata - WBPCB",wind_direction,14341882,deg,hourly,1,location_sensors_endpoint
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",temperature,12236624,c,daily,1,location_sensors_endpoint
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",relativehumidity,12236622,%,daily,1,location_sensors_endpoint
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",wind_speed,14341049,m/s,hourly,1,location_sensors_endpoint
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",wind_direction,14341048,deg,hourly,1,location_sensors_endpoint
+3409318,Lucknow,"Central School, Lucknow - CPCB",temperature,12235481,c,daily,1,location_sensors_endpoint
+3409318,Lucknow,"Central School, Lucknow - CPCB",relativehumidity,12235479,%,daily,1,location_sensors_endpoint
+3409318,Lucknow,"Central School, Lucknow - CPCB",wind_speed,14341839,m/s,hourly,1,location_sensors_endpoint
+3409318,Lucknow,"Central School, Lucknow - CPCB",wind_direction,14341838,deg,hourly,1,location_sensors_endpoint
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",temperature,12235988,c,daily,1,location_sensors_endpoint
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",relativehumidity,12235986,%,daily,1,location_sensors_endpoint
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",wind_speed,14340955,m/s,hourly,1,location_sensors_endpoint
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",wind_direction,14340954,deg,hourly,1,location_sensors_endpoint
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",temperature,12236633,c,daily,1,location_sensors_endpoint
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",relativehumidity,12236631,%,daily,1,location_sensors_endpoint
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",wind_speed,14342139,m/s,hourly,1,location_sensors_endpoint
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",wind_direction,14342138,deg,hourly,1,location_sensors_endpoint
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",temperature,12235525,c,daily,1,location_sensors_endpoint
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",relativehumidity,12235523,%,daily,1,location_sensors_endpoint
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",wind_speed,14341853,m/s,hourly,1,location_sensors_endpoint
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",wind_direction,14341852,deg,hourly,1,location_sensors_endpoint
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",temperature,12235577,c,daily,1,location_sensors_endpoint
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",relativehumidity,12235575,%,daily,1,location_sensors_endpoint
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",wind_speed,14341865,m/s,hourly,1,location_sensors_endpoint
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",wind_direction,14341864,deg,hourly,1,location_sensors_endpoint
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",temperature,12708249,c,daily,1,location_sensors_endpoint
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",relativehumidity,12708247,%,daily,1,location_sensors_endpoint
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",wind_speed,14342049,m/s,hourly,1,location_sensors_endpoint
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",wind_direction,14342048,deg,hourly,1,location_sensors_endpoint
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",temperature,12238378,c,daily,1,location_sensors_endpoint
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",relativehumidity,12238376,%,daily,1,location_sensors_endpoint
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",wind_speed,14341575,m/s,hourly,1,location_sensors_endpoint
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",wind_direction,14341574,deg,hourly,1,location_sensors_endpoint
+6965,Mumbai,"Borivali East, Mumbai - MPCB",temperature,12252661,c,daily,1,location_sensors_endpoint
+6965,Mumbai,"Borivali East, Mumbai - MPCB",relativehumidity,12252659,%,daily,1,location_sensors_endpoint
+6965,Mumbai,"Borivali East, Mumbai - MPCB",wind_speed,14341951,m/s,hourly,1,location_sensors_endpoint
+6965,Mumbai,"Borivali East, Mumbai - MPCB",wind_direction,14341950,deg,hourly,1,location_sensors_endpoint
+3409510,Mumbai,"Byculla, Mumbai - BMC",temperature,12238570,c,daily,1,location_sensors_endpoint
+3409510,Mumbai,"Byculla, Mumbai - BMC",relativehumidity,12238568,%,daily,1,location_sensors_endpoint
+3409510,Mumbai,"Byculla, Mumbai - BMC",wind_speed,14341641,m/s,hourly,1,location_sensors_endpoint
+3409510,Mumbai,"Byculla, Mumbai - BMC",wind_direction,14341640,deg,hourly,1,location_sensors_endpoint
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",temperature,12236412,c,daily,1,location_sensors_endpoint
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",relativehumidity,12236410,%,daily,1,location_sensors_endpoint
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",wind_speed,14341019,m/s,hourly,1,location_sensors_endpoint
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",wind_direction,14341018,deg,hourly,1,location_sensors_endpoint
+3409483,Mumbai,"Chembur, Mumbai - MPCB",temperature,12238387,c,daily,1,location_sensors_endpoint
+3409483,Mumbai,"Chembur, Mumbai - MPCB",relativehumidity,12238385,%,daily,1,location_sensors_endpoint
+3409483,Mumbai,"Chembur, Mumbai - MPCB",wind_speed,14341578,m/s,hourly,1,location_sensors_endpoint
+3409483,Mumbai,"Chembur, Mumbai - MPCB",wind_direction,14341577,deg,hourly,1,location_sensors_endpoint
+6927,Mumbai,"Colaba, Mumbai - MPCB",temperature,12235929,c,daily,1,location_sensors_endpoint
+6927,Mumbai,"Colaba, Mumbai - MPCB",relativehumidity,12235927,%,daily,1,location_sensors_endpoint
+6927,Mumbai,"Colaba, Mumbai - MPCB",wind_speed,14341962,m/s,hourly,1,location_sensors_endpoint
+6927,Mumbai,"Colaba, Mumbai - MPCB",wind_direction,14341961,deg,hourly,1,location_sensors_endpoint
+3409329,Mumbai,"Deonar, Mumbai - IITM",temperature,12236388,c,daily,1,location_sensors_endpoint
+3409329,Mumbai,"Deonar, Mumbai - IITM",relativehumidity,12236386,%,daily,1,location_sensors_endpoint
+3409329,Mumbai,"Deonar, Mumbai - IITM",wind_speed,14341013,m/s,hourly,1,location_sensors_endpoint
+3409329,Mumbai,"Deonar, Mumbai - IITM",wind_direction,14341012,deg,hourly,1,location_sensors_endpoint
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",temperature,12238606,c,daily,1,location_sensors_endpoint
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",relativehumidity,12238604,%,daily,1,location_sensors_endpoint
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",wind_speed,14341647,m/s,hourly,1,location_sensors_endpoint
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",wind_direction,14341646,deg,hourly,1,location_sensors_endpoint
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",temperature,12238588,c,daily,1,location_sensors_endpoint
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",relativehumidity,12238586,%,daily,1,location_sensors_endpoint
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",wind_speed,14342263,m/s,hourly,1,location_sensors_endpoint
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",wind_direction,14342262,deg,hourly,1,location_sensors_endpoint
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",temperature,12238414,c,daily,1,location_sensors_endpoint
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",relativehumidity,12238412,%,daily,1,location_sensors_endpoint
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",wind_speed,14341587,m/s,hourly,1,location_sensors_endpoint
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",wind_direction,14341586,deg,hourly,1,location_sensors_endpoint
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",temperature,12236397,c,daily,1,location_sensors_endpoint
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",relativehumidity,12236395,%,daily,1,location_sensors_endpoint
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",wind_speed,14342058,m/s,hourly,1,location_sensors_endpoint
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",wind_direction,14342057,deg,hourly,1,location_sensors_endpoint
+6945,Mumbai,"Kurla, Mumbai - MPCB",temperature,12235836,c,daily,1,location_sensors_endpoint
+6945,Mumbai,"Kurla, Mumbai - MPCB",relativehumidity,12235835,%,daily,1,location_sensors_endpoint
+6945,Mumbai,"Kurla, Mumbai - MPCB",wind_speed,14340924,m/s,hourly,1,location_sensors_endpoint
+6945,Mumbai,"Kurla, Mumbai - MPCB",wind_direction,14340923,deg,hourly,1,location_sensors_endpoint
+11611,Mumbai,"Malad West, Mumbai - IITM",temperature,12236429,c,daily,1,location_sensors_endpoint
+11611,Mumbai,"Malad West, Mumbai - IITM",relativehumidity,12236427,%,daily,1,location_sensors_endpoint
+11611,Mumbai,"Malad West, Mumbai - IITM",wind_speed,14342064,m/s,hourly,1,location_sensors_endpoint
+11611,Mumbai,"Malad West, Mumbai - IITM",wind_direction,14342063,deg,hourly,1,location_sensors_endpoint
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",temperature,12238351,c,daily,1,location_sensors_endpoint
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",relativehumidity,12238349,%,daily,1,location_sensors_endpoint
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",wind_speed,14341566,m/s,hourly,1,location_sensors_endpoint
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",wind_direction,14341565,deg,hourly,1,location_sensors_endpoint
+6956,Mumbai,"Powai, Mumbai - MPCB",temperature,12235899,c,daily,1,location_sensors_endpoint
+6956,Mumbai,"Powai, Mumbai - MPCB",relativehumidity,12235897,%,daily,1,location_sensors_endpoint
+6956,Mumbai,"Powai, Mumbai - MPCB",wind_speed,14340936,m/s,hourly,1,location_sensors_endpoint
+6956,Mumbai,"Powai, Mumbai - MPCB",wind_direction,14340935,deg,hourly,1,location_sensors_endpoint
+3409513,Mumbai,"Sewri, Mumbai - BMC",temperature,12238597,c,daily,1,location_sensors_endpoint
+3409513,Mumbai,"Sewri, Mumbai - BMC",relativehumidity,12238595,%,daily,1,location_sensors_endpoint
+3409513,Mumbai,"Sewri, Mumbai - BMC",wind_speed,14342266,m/s,hourly,1,location_sensors_endpoint
+3409513,Mumbai,"Sewri, Mumbai - BMC",wind_direction,14342265,deg,hourly,1,location_sensors_endpoint
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",temperature,12238579,c,daily,1,location_sensors_endpoint
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",relativehumidity,12238577,%,daily,1,location_sensors_endpoint
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",wind_speed,14341644,m/s,hourly,1,location_sensors_endpoint
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",wind_direction,14341643,deg,hourly,1,location_sensors_endpoint
+6967,Mumbai,"Sion, Mumbai - MPCB",temperature,12243933,c,daily,1,location_sensors_endpoint
+6967,Mumbai,"Sion, Mumbai - MPCB",relativehumidity,12243931,%,daily,1,location_sensors_endpoint
+6967,Mumbai,"Sion, Mumbai - MPCB",wind_speed,14340940,m/s,hourly,1,location_sensors_endpoint
+6967,Mumbai,"Sion, Mumbai - MPCB",wind_direction,14340939,deg,hourly,1,location_sensors_endpoint
+3409323,Mumbai,"Worli, Mumbai - MPCB",temperature,12235917,c,daily,1,location_sensors_endpoint
+3409323,Mumbai,"Worli, Mumbai - MPCB",relativehumidity,12235915,%,daily,1,location_sensors_endpoint
+3409323,Mumbai,"Worli, Mumbai - MPCB",wind_speed,14341956,m/s,hourly,1,location_sensors_endpoint
+3409323,Mumbai,"Worli, Mumbai - MPCB",wind_direction,14341955,deg,hourly,1,location_sensors_endpoint
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",temperature,12238216,c,daily,1,location_sensors_endpoint
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",relativehumidity,12238214,%,daily,1,location_sensors_endpoint
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",wind_speed,14341524,m/s,hourly,1,location_sensors_endpoint
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",wind_direction,14341523,deg,hourly,1,location_sensors_endpoint
+3409468,Nagpur,"Mahal, Nagpur - MPCB",temperature,12238252,c,daily,1,location_sensors_endpoint
+3409468,Nagpur,"Mahal, Nagpur - MPCB",relativehumidity,12238250,%,daily,1,location_sensors_endpoint
+3409468,Nagpur,"Mahal, Nagpur - MPCB",wind_speed,14341536,m/s,hourly,1,location_sensors_endpoint
+3409468,Nagpur,"Mahal, Nagpur - MPCB",wind_direction,14341535,deg,hourly,1,location_sensors_endpoint
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",temperature,12235629,c,daily,1,location_sensors_endpoint
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",relativehumidity,12235627,%,daily,1,location_sensors_endpoint
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",wind_speed,14341877,m/s,hourly,1,location_sensors_endpoint
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",wind_direction,14341876,deg,hourly,1,location_sensors_endpoint
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",temperature,12238225,c,daily,1,location_sensors_endpoint
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",relativehumidity,12238223,%,daily,1,location_sensors_endpoint
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",wind_speed,14341527,m/s,hourly,1,location_sensors_endpoint
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",wind_direction,14341526,deg,hourly,1,location_sensors_endpoint
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",temperature,12238333,c,daily,1,location_sensors_endpoint
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",relativehumidity,12238331,%,daily,1,location_sensors_endpoint
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",wind_speed,14341560,m/s,hourly,1,location_sensors_endpoint
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",wind_direction,14341559,deg,hourly,1,location_sensors_endpoint
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",temperature,12235908,c,daily,1,location_sensors_endpoint
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",relativehumidity,12235906,%,daily,1,location_sensors_endpoint
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",wind_speed,14341953,m/s,hourly,1,location_sensors_endpoint
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",wind_direction,14341952,deg,hourly,1,location_sensors_endpoint
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",temperature,12243952,c,daily,1,location_sensors_endpoint
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",relativehumidity,12243950,%,daily,1,location_sensors_endpoint
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",wind_speed,14341590,m/s,hourly,1,location_sensors_endpoint
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",wind_direction,14341589,deg,hourly,1,location_sensors_endpoint
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",temperature,12238279,c,daily,1,location_sensors_endpoint
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",relativehumidity,12238277,%,daily,1,location_sensors_endpoint
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",wind_speed,14341545,m/s,hourly,1,location_sensors_endpoint
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",wind_direction,14341544,deg,hourly,1,location_sensors_endpoint
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",temperature,12238315,c,daily,1,location_sensors_endpoint
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",relativehumidity,12238313,%,daily,1,location_sensors_endpoint
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",wind_speed,14341554,m/s,hourly,1,location_sensors_endpoint
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",wind_direction,14341553,deg,hourly,1,location_sensors_endpoint
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",temperature,12236194,c,daily,1,location_sensors_endpoint
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",relativehumidity,12236192,%,daily,1,location_sensors_endpoint
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",wind_speed,14342016,m/s,hourly,1,location_sensors_endpoint
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",wind_direction,14342015,deg,hourly,1,location_sensors_endpoint
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",temperature,12236185,c,daily,1,location_sensors_endpoint
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",relativehumidity,12236183,%,daily,1,location_sensors_endpoint
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",wind_speed,14342013,m/s,hourly,1,location_sensors_endpoint
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",wind_direction,14342012,deg,hourly,1,location_sensors_endpoint
+10670,Patna,"Muradpur, Patna - BSPCB",temperature,12236096,c,daily,1,location_sensors_endpoint
+10670,Patna,"Muradpur, Patna - BSPCB",relativehumidity,12236094,%,daily,1,location_sensors_endpoint
+10670,Patna,"Muradpur, Patna - BSPCB",wind_speed,14341983,m/s,hourly,1,location_sensors_endpoint
+10670,Patna,"Muradpur, Patna - BSPCB",wind_direction,14341982,deg,hourly,1,location_sensors_endpoint
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",temperature,12236105,c,daily,1,location_sensors_endpoint
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",relativehumidity,12236103,%,daily,1,location_sensors_endpoint
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",wind_speed,14341986,m/s,hourly,1,location_sensors_endpoint
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",wind_direction,14341985,deg,hourly,1,location_sensors_endpoint
+10697,Patna,"Samanpura, Patna - BSPCB",temperature,12236114,c,daily,1,location_sensors_endpoint
+10697,Patna,"Samanpura, Patna - BSPCB",relativehumidity,12236112,%,daily,1,location_sensors_endpoint
+10697,Patna,"Samanpura, Patna - BSPCB",wind_speed,14341989,m/s,hourly,1,location_sensors_endpoint
+10697,Patna,"Samanpura, Patna - BSPCB",wind_direction,14341988,deg,hourly,1,location_sensors_endpoint
+3409438,Pune,"Katraj Dairy, Pune - MPCB",temperature,12248373,c,daily,1,location_sensors_endpoint
+3409438,Pune,"Katraj Dairy, Pune - MPCB",relativehumidity,12248371,%,daily,1,location_sensors_endpoint
+3409438,Pune,"Katraj Dairy, Pune - MPCB",wind_speed,14341458,m/s,hourly,1,location_sensors_endpoint
+3409438,Pune,"Katraj Dairy, Pune - MPCB",wind_direction,14341457,deg,hourly,1,location_sensors_endpoint
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",temperature,12236466,c,daily,1,location_sensors_endpoint
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",relativehumidity,12236464,%,daily,1,location_sensors_endpoint
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",wind_speed,14341024,m/s,hourly,1,location_sensors_endpoint
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",wind_direction,14341023,deg,hourly,1,location_sensors_endpoint
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",temperature,12238008,c,daily,1,location_sensors_endpoint
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",relativehumidity,12238006,%,daily,1,location_sensors_endpoint
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",wind_speed,14342239,m/s,hourly,1,location_sensors_endpoint
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",wind_direction,14342238,deg,hourly,1,location_sensors_endpoint

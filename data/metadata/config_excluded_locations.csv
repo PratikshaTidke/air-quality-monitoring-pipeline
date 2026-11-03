@@ -1,0 +1,10 @@
+location_id,city,location_name,reason
+6257818,Delhi,"Cantonment Area, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6254665,Delhi,"Commonwealth Sports Complex, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6254666,Delhi,"IGNOU_Maidan Garhi, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6254663,Delhi,"JNU, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6254664,Delhi,"NSUT Jaffarpur, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6254594,Delhi,"Talkatora Garden, Delhi - DPCC",pm25:only_2026_records; pm10:only_2026_records; no2:only_2026_records; co:only_2026_records; o3:only_2026_records; so2:only_2026_records; no:only_2026_records; nox:only_2026_records
+6948,Mumbai,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai - MPCB",co:only_2025_records
+12040,Mumbai,"Mulund West, Mumbai - MPCB",o3:only_2025_records
+6959,Mumbai,"Siddharth Nagar-Worli, Mumbai - IITM",so2:no_records

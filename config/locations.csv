@@ -1,0 +1,135 @@
+location_id,city,location_name,locality_raw,city_source,provider,timezone,latitude,longitude,datetime_last_utc,n_sensors_listed
+227536,Ahmedabad,"Chandkheda, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.107969,72.574648,2026-11-02T05:45:00Z,18
+227534,Ahmedabad,"Gyaspur, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,22.977134,72.553024,2026-11-02T06:00:00Z,18
+5631,Ahmedabad,"Maninagar, Ahmedabad - GPCB",,name,CPCB,Asia/Kolkata,23.002657,72.591912,2026-11-02T06:15:00Z,18
+301387,Ahmedabad,"Raikhad, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.020509,72.579261,2026-11-02T06:15:00Z,18
+227533,Ahmedabad,"Rakhial, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.016834,72.625775,2026-11-02T06:30:00Z,18
+228303,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.041137,72.456691,2026-11-02T06:30:00Z,18
+228300,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.023389,72.515201,2026-11-02T06:15:00Z,18
+228297,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",,name,CPCB,Asia/Kolkata,23.076793,72.627874,2026-11-02T06:30:00Z,18
+5548,Bengaluru,"BTM Layout, Bengaluru - CPCB",,name,CPCB,Asia/Kolkata,12.9135218,77.5950804,2026-11-02T06:15:00Z,18
+3409312,Bengaluru,"BWSSB Kadabesanahalli, Bengaluru - CPCB",,name,CPCB,Asia/Kolkata,12.9352049,77.6814488,2026-10-11T10:30:00Z,12
+6974,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,12.951913,77.539784,2026-11-02T06:00:00Z,18
+6984,Bengaluru,"Hebbal, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,13.029152,77.585901,2026-11-02T06:15:00Z,18
+6983,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,12.938539,77.5901,2026-11-01T17:00:00Z,18
+6973,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,12.920984,77.584908,2026-11-02T06:00:00Z,18
+3409434,Bengaluru,"Jigani, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,12.7816279,77.6299145,2026-10-23T14:45:00Z,12
+3409388,Bengaluru,"Kasturi Nagar, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,13.003872,77.664217,2026-10-20T20:15:00Z,12
+5607,Bengaluru,"Peenya, Bengaluru - CPCB",,name,CPCB,Asia/Kolkata,13.0270199,77.494094,2026-11-02T06:15:00Z,18
+3409393,Bengaluru,"Shivapura_Peenya, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,13.0246342,77.5080115,2026-10-18T08:15:00Z,12
+6975,Bengaluru,"Silk Board, Bengaluru - KSPCB",,name,CPCB,Asia/Kolkata,12.917348,77.622813,2026-11-02T06:30:00Z,18
+11579,Chennai,"Kodungaiyur, Chennai - TNPCB",,name,CPCB,Asia/Kolkata,13.1278,80.2642,2026-11-02T06:15:00Z,18
+10780,Chennai,"Manali Village, Chennai - TNPCB",,name,CPCB,Asia/Kolkata,13.1662,80.2584,2026-11-02T06:15:00Z,18
+2586,Chennai,"Manali, Chennai - CPCB",,name,CPCB,Asia/Kolkata,13.164544,80.26285,2026-11-02T06:00:00Z,18
+12046,Chennai,"Perungudi, Chennai - TNPCB",,name,CPCB,Asia/Kolkata,12.9533,80.2357,2026-11-02T06:30:00Z,12
+11578,Chennai,"Royapuram, Chennai - TNPCB",,name,CPCB,Asia/Kolkata,13.1036,80.2909,2026-11-02T06:30:00Z,18
+5655,Chennai,"Velachery Res. Area, Chennai - CPCB",,name,CPCB,Asia/Kolkata,13.0052189,80.2398125,2026-11-02T06:30:00Z,18
+6932,Delhi,"Alipur, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.815329,77.15301,2026-11-02T06:15:00Z,18
+235,Delhi,"Anand Vihar, New Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.646835,77.316032,2026-11-02T06:15:00Z,18
+8917,Delhi,"Ashok Vihar, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.695381,77.181665,2026-11-02T06:15:00Z,18
+8472,Delhi,"Bawana, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.7762,77.051074,2026-11-02T06:15:00Z,17
+11603,Delhi,"Chandni Chowk, Delhi - IITM",,name,CPCB,Asia/Kolkata,28.656756,77.227234,2026-11-02T05:45:00Z,18
+5626,Delhi,"DTU, New Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.7500499,77.1112615,2026-11-02T06:15:00Z,18
+6934,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.498571,77.26484,2026-11-02T06:15:00Z,18
+6931,Delhi,"Dwarka-Sector 8, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.5710274,77.0719006,2026-11-02T06:15:00Z,18
+6359,Delhi,"IHBAS, Dilshad Garden,New Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.6811736,77.3025234,2026-11-02T06:00:00Z,18
+5613,Delhi,"ITO, New Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.628624,77.24106,2026-11-02T06:00:00Z,14
+8235,Delhi,"Jahangirpuri, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.73282,77.170633,2026-11-02T06:15:00Z,18
+6957,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.58028,77.233829,2026-11-02T06:15:00Z,18
+6929,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.611281,77.237738,2026-11-02T06:15:00Z,18
+6358,Delhi,"Mandir Marg, New Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.636429,77.201067,2026-11-02T06:15:00Z,18
+10486,Delhi,"Mundka, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.684678,77.076574,2026-11-02T06:30:00Z,18
+5622,Delhi,"NSIT Dwarka, Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.60909,77.0325413,2026-11-02T06:15:00Z,18
+10488,Delhi,"Najafgarh, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.570173,76.933762,2026-11-02T06:30:00Z,18
+10485,Delhi,"Narela, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.822836,77.101981,2026-11-02T06:30:00Z,18
+8365,Delhi,"Nehru Nagar, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.56789,77.250515,2026-11-02T06:30:00Z,18
+8239,Delhi,"Okhla Phase-2, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.530785,77.271255,2026-11-02T06:30:00Z,18
+6960,Delhi,"Patparganj, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.623748,77.287205,2026-11-02T06:30:00Z,17
+50,Delhi,"Punjabi Bagh, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.674045,77.131023,2026-11-02T06:30:00Z,18
+6356,Delhi,"Pusa, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.639645,77.146262,2026-11-02T06:30:00Z,12
+17,Delhi,"R K Puram, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.563262,77.186937,2026-11-02T06:30:00Z,18
+10831,Delhi,"Rohini, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.732528,77.11992,2026-11-02T06:30:00Z,18
+5630,Delhi,"Shadipur, Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.6514781,77.1473105,2026-11-02T06:30:00Z,18
+5586,Delhi,"Sirifort, Delhi - CPCB",,name,CPCB,Asia/Kolkata,28.5504249,77.2159377,2026-11-02T06:30:00Z,12
+8475,Delhi,"Sonia Vihar, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.710508,77.249485,2026-11-02T06:30:00Z,18
+10484,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.531346,77.190156,2026-11-02T06:30:00Z,18
+6938,Delhi,"Vivek Vihar, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.672342,77.31526,2026-11-02T06:30:00Z,18
+8915,Delhi,"Wazirpur, Delhi - DPCC",,name,CPCB,Asia/Kolkata,28.699793,77.165453,2026-11-02T06:30:00Z,18
+3409360,Guwahati,"IITG, Guwahati - PCBA",,name,CPCB,Asia/Kolkata,26.202863600000004,91.70046436,2026-11-02T06:00:00Z,12
+3409390,Guwahati,"LGBI Airport, Guwahati - PCBA",,name,CPCB,Asia/Kolkata,26.10887,91.58954399999999,2026-11-02T06:00:00Z,12
+42240,Guwahati,"Pan Bazaar, Guwahati - APCB",,name,CPCB,Asia/Kolkata,26.1875,91.744194,2026-11-02T06:00:00Z,17
+10903,Guwahati,"Railway Colony, Guwahati - APCB",,name,CPCB,Asia/Kolkata,26.181742,91.78063,2026-11-02T06:30:00Z,18
+5599,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.540891,78.358528,2026-11-02T06:15:00Z,18
+5623,Hyderabad,"Central University, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.460103,78.334361,2026-11-02T06:15:00Z,18
+344103,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.470431,78.566959,2026-10-29T07:45:00Z,18
+5645,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.5184,78.278777,2026-11-02T06:15:00Z,18
+5624,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.5316895,78.218939,2026-11-02T06:15:00Z,18
+344144,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.585704999999997,78.126199,2026-11-02T06:00:00Z,18
+346258,Hyderabad,"Kokapet, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.393559,78.33919399999999,2026-11-02T06:15:00Z,17
+344104,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.544898999999997,78.486949,2026-11-02T05:00:00Z,18
+344142,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.429398,78.569354,2026-11-02T06:15:00Z,18
+352465,Hyderabad,"New Malakpet, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.37206,78.50864,2026-11-02T06:30:00Z,18
+346257,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.528544,78.28619499999999,2026-11-02T06:30:00Z,18
+344140,Hyderabad,"Somajiguda, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.417094,78.457437,2026-11-02T06:30:00Z,18
+407,Hyderabad,"Zoo Park, Hyderabad - TSPCB",,name,CPCB,Asia/Kolkata,17.349694,78.451437,2026-11-02T06:30:00Z,18
+3409501,Indore,"Airport Area, Indore - IMC",,name,CPCB,Asia/Kolkata,22.7289,75.8076,2026-11-02T04:30:00Z,12
+7292,Indore,"Chhoti Gwaltoli, Indore - MPPCB",,name,CPCB,Asia/Kolkata,22.431,75.5213,2026-11-02T06:00:00Z,18
+3409500,Indore,"Maguda Nagar, Indore - IMC",,name,CPCB,Asia/Kolkata,22.7524,75.8872,2026-11-02T06:15:00Z,11
+3409499,Indore,"Regional Park, Indore - MPPCB",,name,CPCB,Asia/Kolkata,22.678,75.8559,2026-11-01T03:30:00Z,12
+3409498,Indore,"Residency Area, Indore - IMC",,name,CPCB,Asia/Kolkata,22.7084,75.8815,2026-11-02T06:15:00Z,12
+5635,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.902909,75.836858,2026-11-02T05:45:00Z,18
+3409430,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.843698,75.766894,2026-11-02T06:00:00Z,12
+5633,Jaipur,"Police Commissionerate, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.9164092,75.7994901,2026-11-02T06:00:00Z,18
+3409433,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.786682,75.827928,2026-11-02T06:00:00Z,12
+3409432,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.960669,75.771817,2026-11-02T06:15:00Z,12
+5612,Jaipur,"Shastri Nagar, Jaipur - RSPCB",,name,CPCB,Asia/Kolkata,26.9502929,75.730943,2026-11-02T04:30:00Z,18
+10918,Kolkata,"Ballygunge, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.5367507,88.3638022,2026-11-02T05:45:00Z,18
+10851,Kolkata,"Bidhannagar, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.58157048,88.41002457,2026-11-02T06:00:00Z,18
+6981,Kolkata,"Fort William, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.55664,88.342674,2026-11-02T06:00:00Z,18
+6950,Kolkata,"Jadavpur, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.49929,88.36917,2026-11-02T05:45:00Z,18
+3409320,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.627875,88.3804,2026-11-02T06:00:00Z,12
+10904,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.51106,88.35142,2026-11-02T06:00:00Z,18
+10633,Kolkata,"Victoria, Kolkata - WBPCB",,name,CPCB,Asia/Kolkata,22.5448082,88.3403691,2026-11-02T06:15:00Z,18
+227386,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",,name,CPCB,Asia/Kolkata,26.766433000000003,80.927299,2026-11-02T06:15:00Z,18
+3409318,Lucknow,"Central School, Lucknow - CPCB",,name,CPCB,Asia/Kolkata,26.8821003,80.9302753,2026-11-02T06:00:00Z,12
+7140,Lucknow,"Gomti Nagar, Lucknow - UPPCB",,name,CPCB,Asia/Kolkata,26.86812,81.005119,2026-11-02T06:15:00Z,18
+229404,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",,name,CPCB,Asia/Kolkata,26.90723,80.98579000000001,2026-11-02T06:15:00Z,18
+5659,Lucknow,"Lalbagh, Lucknow - CPCB",,name,CPCB,Asia/Kolkata,26.8458805,80.9365541,2026-11-02T06:15:00Z,18
+2456,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",,name,CPCB,Asia/Kolkata,26.83399722,80.8917361,2026-11-02T06:30:00Z,18
+3409328,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",,name,CPCB,Asia/Kolkata,19.0627,72.84614,2026-11-02T05:45:00Z,12
+3409482,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.065931,72.862131,2026-10-31T13:00:00Z,12
+6965,Mumbai,"Borivali East, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.227474,72.864394,2026-11-02T06:00:00Z,18
+3409510,Mumbai,"Byculla, Mumbai - BMC",,name,CPCB,Asia/Kolkata,18.9767,72.838,2026-11-02T06:00:00Z,12
+12024,Mumbai,"Chakala-Andheri East, Mumbai - IITM",,name,CPCB,Asia/Kolkata,19.11074,72.86084,2026-11-02T06:15:00Z,18
+3409483,Mumbai,"Chembur, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.0364585,72.8954371,2026-11-02T06:00:00Z,12
+6927,Mumbai,"Colaba, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,18.91,72.82,2026-11-02T06:15:00Z,18
+3409329,Mumbai,"Deonar, Mumbai - IITM",,name,CPCB,Asia/Kolkata,19.04946,72.923,2026-11-02T06:15:00Z,12
+3409514,Mumbai,"Ghatkopar, Mumbai - BMC",,name,CPCB,Asia/Kolkata,19.083694,72.920967,2026-11-02T06:15:00Z,12
+3409512,Mumbai,"Kandivali West, Mumbai - BMC",,name,CPCB,Asia/Kolkata,19.215859,72.831718,2026-10-31T12:45:00Z,12
+3409486,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.0632143,72.8456324,2026-11-02T06:00:00Z,12
+12039,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",,name,CPCB,Asia/Kolkata,19.164394,72.928297,2026-11-02T06:15:00Z,18
+6945,Mumbai,"Kurla, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.0863,72.8888,2026-11-02T06:15:00Z,18
+11611,Mumbai,"Malad West, Mumbai - IITM",,name,CPCB,Asia/Kolkata,19.19709,72.82204,2026-11-02T06:15:00Z,18
+3409479,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.1878657,72.8304069,2026-11-02T06:15:00Z,12
+6956,Mumbai,"Powai, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.1375,72.915056,2026-11-02T06:00:00Z,18
+3409513,Mumbai,"Sewri, Mumbai - BMC",,name,CPCB,Asia/Kolkata,19.000084,72.85673,2026-11-02T04:45:00Z,12
+3409511,Mumbai,"Shivaji Nagar, Mumbai - BMC",,name,CPCB,Asia/Kolkata,19.060498,72.923356,2026-11-02T06:30:00Z,12
+6967,Mumbai,"Sion, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.047,72.8746,2026-11-02T06:15:00Z,18
+3409323,Mumbai,"Worli, Mumbai - MPCB",,name,CPCB,Asia/Kolkata,18.9936162,72.8128113,2026-11-02T06:30:00Z,12
+3409464,Nagpur,"Ambazari, Nagpur - MPCB",,name,CPCB,Asia/Kolkata,21.121801,79.04952,2026-11-02T06:00:00Z,12
+3409468,Nagpur,"Mahal, Nagpur - MPCB",,name,CPCB,Asia/Kolkata,21.14472,79.107595,2026-11-02T06:00:00Z,12
+5621,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",,name,CPCB,Asia/Kolkata,21.152875,79.0517531,2026-11-02T06:30:00Z,18
+3409465,Nagpur,"Ram Nagar, Nagpur - MPCB",,name,CPCB,Asia/Kolkata,21.143383,79.048912,2026-11-02T06:30:00Z,12
+3409477,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.090337,73.014232,2026-11-02T03:30:00Z,12
+6943,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.1135051,73.008978,2026-11-02T06:15:00Z,18
+3409487,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.0575752,73.0151367,2026-11-02T06:00:00Z,12
+3409471,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.02579,73.10297,2026-11-02T06:30:00Z,12
+3409475,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",,name,CPCB,Asia/Kolkata,19.063,73.1209,2026-11-02T06:00:00Z,12
+7495,Patna,"DRM Office Danapur, Patna - BSPCB",,name,CPCB,Asia/Kolkata,25.586562,85.043586,2026-11-02T06:00:00Z,18
+10630,Patna,"Govt. High School Shikarpur, Patna - BSPCB",,name,CPCB,Asia/Kolkata,25.592539,85.227158,2026-11-02T06:15:00Z,18
+10670,Patna,"Muradpur, Patna - BSPCB",,name,CPCB,Asia/Kolkata,25.619651,85.147382,2026-11-02T06:15:00Z,18
+10599,Patna,"Rajbansi Nagar, Patna - BSPCB",,name,CPCB,Asia/Kolkata,25.599486,85.113666,2026-11-02T06:00:00Z,18
+10697,Patna,"Samanpura, Patna - BSPCB",,name,CPCB,Asia/Kolkata,25.596727,85.085624,2026-11-02T06:30:00Z,18
+3409438,Pune,"Katraj Dairy, Pune - MPCB",,name,CPCB,Asia/Kolkata,18.45445,73.854155,2026-11-02T06:00:00Z,12
+11613,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",,name,CPCB,Asia/Kolkata,18.530085,73.849598,2026-11-01T16:30:00Z,18
+3409439,Pune,"Savitribai Phule Pune University, Pune - MPCB",,name,CPCB,Asia/Kolkata,18.547056,73.826908,2026-11-02T06:00:00Z,12
