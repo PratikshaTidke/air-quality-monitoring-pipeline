@@ -1,0 +1,103 @@
+{
+  "run_started_utc": "2026-11-04T07:28:51+00:00",
+  "run_finished_utc": "2026-11-04T07:31:11+00:00",
+  "dry_run": false,
+  "lookup": {
+    "model": "era5",
+    "lookup_date": "2025-02-19",
+    "timezone": "Asia/Kolkata",
+    "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+    "purpose": "Grid-cell discovery only; not historical precipitation extraction"
+  },
+  "locations_requested": 134,
+  "successful_locations": 134,
+  "failed_locations": 0,
+  "unique_grid_cells": 33,
+  "shared_cells_between_cities": [
+    {
+      "grid_cell_id": "era5_19_73",
+      "cities": [
+        "Mumbai",
+        "Navi Mumbai"
+      ],
+      "n_locations": 19
+    }
+  ],
+  "city_wise_unique_cell_counts": {
+    "Ahmedabad": 2,
+    "Bengaluru": 3,
+    "Chennai": 2,
+    "Delhi": 4,
+    "Guwahati": 2,
+    "Hyderabad": 3,
+    "Indore": 3,
+    "Jaipur": 2,
+    "Kolkata": 3,
+    "Lucknow": 2,
+    "Mumbai": 2,
+    "Nagpur": 2,
+    "Navi Mumbai": 1,
+    "Patna": 2,
+    "Pune": 1
+  },
+  "sum_of_city_wise_cell_counts": 34,
+  "distance_km": {
+    "mean": 11.29,
+    "max": 21.412
+  },
+  "farthest_locations": [
+    {
+      "location_id": 6927,
+      "city": "Mumbai",
+      "location_name": "Colaba, Mumbai - MPCB",
+      "distance_km": 21.412
+    },
+    {
+      "location_id": 3409323,
+      "city": "Mumbai",
+      "location_name": "Worli, Mumbai - MPCB",
+      "distance_km": 19.694
+    },
+    {
+      "location_id": 11611,
+      "city": "Mumbai",
+      "location_name": "Malad West, Mumbai - IITM",
+      "distance_km": 19.589
+    },
+    {
+      "location_id": 12024,
+      "city": "Mumbai",
+      "location_name": "Chakala-Andheri East, Mumbai - IITM",
+      "distance_km": 19.119
+    },
+    {
+      "location_id": 3409479,
+      "city": "Mumbai",
+      "location_name": "Mindspace-Malad West, Mumbai - MPCB",
+      "distance_km": 19.1
+    }
+  ],
+  "tondare_taloja_mapping": [
+    {
+      "location_id": 3409475,
+      "requested_lat": 19.063,
+      "requested_lon": 73.1209,
+      "grid_cell_id": "era5_19_73",
+      "cell_lat": 19.0,
+      "cell_lon": 73.0,
+      "model": "era5",
+      "distance_km": 14.511,
+      "city": "Navi Mumbai",
+      "location_name": "Tondare-Taloja, Navi Mumbai - MPCB"
+    }
+  ],
+  "api_calls_this_run": 134,
+  "failed_requests": [],
+  "complete": true,
+  "csv_files_written": true,
+  "outputs": {
+    "location_grid_cells": "D:\\DA\\Projects\\air-quality-pipeline\\config\\location_grid_cells.csv",
+    "grid_cells": "D:\\DA\\Projects\\air-quality-pipeline\\config\\grid_cells.csv",
+    "cache": "D:\\DA\\Projects\\air-quality-pipeline\\data\\metadata\\grid_cell_cache.jsonl"
+  }
+}
