@@ -55,6 +55,7 @@ PRECIP_END_DATE = "2026-10-24"
 OPENAQ_BASE_URL = "https://api.openaq.org/v3"
 OPENAQ_PAGE_LIMIT = 1000
 OPENAQ_MIN_SECONDS_BETWEEN_CALLS = 1.05       # ~57 calls/min (limit is 60/min, 2000/hour)
+OPENAQ_HOURLY_EXTRACTION_MIN_SECONDS = 1.9
  
 OPENMETEO_ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
 OPENMETEO_MODEL = "era5"

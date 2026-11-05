@@ -14,12 +14,18 @@ from config import (
  
  
 class OpenAQClient:
-    def __init__(self, api_key=None):
+    def __init__(self, api_key=None, min_interval=None):
         key = api_key or get_env("OPENAQ_API_KEY")
         self.session = requests.Session()
         self.session.headers.update({"X-API-Key": key})
         self._last_call = 0.0
         self.calls = 0
+
+        self.min_interval = (
+            OPENAQ_MIN_SECONDS_BETWEEN_CALLS
+            if min_interval is None
+            else float(min_interval)
+    )
  
     # ------------------------------------------------------------------
     def get(self, path, params=None):
@@ -27,7 +33,7 @@ class OpenAQClient:
         last_error = "unknown"
  
         for attempt in range(1, MAX_RETRIES + 1):
-            wait = OPENAQ_MIN_SECONDS_BETWEEN_CALLS - (time.monotonic() - self._last_call)
+            wait = self.min_interval - (time.monotonic() - self._last_call)
             if wait > 0:
                 time.sleep(wait)
             self._last_call = time.monotonic()
