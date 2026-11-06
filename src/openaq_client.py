@@ -56,7 +56,7 @@ class OpenAQClient:
                 time.sleep(self._seconds_until_reset(resp, default=30) + 1)
                 continue
  
-            if resp.status_code >= 500:
+            if resp.status_code == 408 or resp.status_code >= 500:
                 last_error = f"HTTP {resp.status_code}"
                 time.sleep(min(2 ** attempt, 60))
                 continue

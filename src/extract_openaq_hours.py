@@ -3,7 +3,7 @@ import csv
 import json
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 
@@ -34,6 +34,28 @@ WINDOW_HOURS = int(
     (datetime.fromisoformat(HOURLY_REQUEST_TO) - datetime.fromisoformat(HOURLY_REQUEST_FROM)).total_seconds() // 3600
 )
 EST_PAGES_PER_SENSOR = -(-WINDOW_HOURS // OPENAQ_PAGE_LIMIT)   # ceiling
+WINDOW_START_UTC = datetime.fromisoformat(HOURLY_REQUEST_FROM).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def build_windows(chunk_days):
+    """(datetime_from, datetime_to) pairs that cover the whole extraction window.
+
+    Without chunking this is the single full window. With chunking, each window is at most
+    chunk_days long and starts ONE DAY EARLIER than the previous window ended, so a boundary
+    hour can never be lost whatever the API's inclusive/exclusive rules are. Rows that appear
+    in two windows are written once (the repeat is counted as overlap_skipped)."""
+    start = datetime.fromisoformat(HOURLY_REQUEST_FROM)
+    end = datetime.fromisoformat(HOURLY_REQUEST_TO)
+    if not chunk_days:
+        return [(HOURLY_REQUEST_FROM, HOURLY_REQUEST_TO)]
+    windows, cursor = [], start
+    while cursor < end:
+        nxt = min(cursor + timedelta(days=chunk_days), end)
+        # first window starts one hour early so the very first hour survives an exclusive 'from' filter
+        window_from = start - timedelta(hours=1) if cursor == start else cursor - timedelta(days=1)
+        windows.append((window_from.isoformat(), nxt.isoformat()))
+        cursor = nxt
+    return windows
 
 
 # ----------------------------------------------------------------------------
@@ -100,7 +122,7 @@ def append_manifest(run_id, row):
 # ----------------------------------------------------------------------------
 # One sensor
 # ----------------------------------------------------------------------------
-def extract_sensor(client, task, run_id):
+def extract_sensor(client, task, run_id, windows):
     sensor_id = int(task["sensor_id"])
     location_id = int(task["location_id"])
     endpoint = f"/v3/sensors/{sensor_id}/hours"
@@ -108,47 +130,54 @@ def extract_sensor(client, task, run_id):
     final_path = OUT_DIR / file_name
     part_path = OUT_DIR / (file_name + ".part")
 
-    rows = pages = duplicates = 0
+    rows = pages = duplicates = overlap_skipped = 0
     first_utc = last_utc = None
-    seen_periods, units = set(), set()
+    seen_periods, units = {}, set()   # period start -> index of the window that wrote it
 
     try:
         with part_path.open("w", newline="", encoding="utf-8") as fh:
             writer = csv.DictWriter(fh, fieldnames=COLUMNS, extrasaction="raise")
             writer.writeheader()
 
-            for page, results in client.pages(
-                f"/sensors/{sensor_id}/hours",
-                {"datetime_from": HOURLY_REQUEST_FROM, "datetime_to": HOURLY_REQUEST_TO},
-            ):
-                pages = page
-                fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
-                audit = {
-                    "run_id": run_id,
-                    "extraction_timestamp": fetched_at,
-                    "source_endpoint": endpoint,
-                    "request_from": HOURLY_REQUEST_FROM,
-                    "request_to": HOURLY_REQUEST_TO,
-                    "page_number": page,
-                    "source_file": file_name,
-                }
-                for rec in results:
-                    row = flatten_record(rec, sensor_id, location_id, audit)
+            for window_index, (window_from, window_to) in enumerate(windows):
+                for page, results in client.pages(
+                    f"/sensors/{sensor_id}/hours",
+                    {"datetime_from": window_from, "datetime_to": window_to},
+                ):
+                    pages += 1
+                    fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+                    audit = {
+                        "run_id": run_id,
+                        "extraction_timestamp": fetched_at,
+                        "source_endpoint": endpoint,
+                        "request_from": window_from,
+                        "request_to": window_to,
+                        "page_number": page,
+                        "source_file": file_name,
+                    }
+                    for rec in results:
+                        row = flatten_record(rec, sensor_id, location_id, audit)
 
-                    missing = [c for c in REQUIRED_COLUMNS if row.get(c) in (None, "")]
-                    if missing:
-                        raise ValueError(f"record missing required fields {missing} (page {page})")
+                        missing = [c for c in REQUIRED_COLUMNS if row.get(c) in (None, "")]
+                        if missing:
+                            raise ValueError(f"record missing required fields {missing} (page {page})")
 
-                    writer.writerow(row)
-                    rows += 1
-                    start = row["datetime_from_utc"]
-                    first_utc = start if first_utc is None or start < first_utc else first_utc
-                    last_utc = start if last_utc is None or start > last_utc else last_utc
-                    if start in seen_periods:
-                        duplicates += 1
-                    seen_periods.add(start)
-                    if row["unit"]:
-                        units.add(row["unit"])
+                        start = row["datetime_from_utc"]
+                        if len(windows) > 1 and start < WINDOW_START_UTC:
+                            continue                  # belongs before the project window
+                        if start in seen_periods and seen_periods[start] != window_index:
+                            overlap_skipped += 1          # same hour returned by two windows
+                            continue
+                        if start in seen_periods:
+                            duplicates += 1               # a real duplicate inside one window
+                        seen_periods[start] = window_index
+
+                        writer.writerow(row)
+                        rows += 1
+                        first_utc = start if first_utc is None or start < first_utc else first_utc
+                        last_utc = start if last_utc is None or start > last_utc else last_utc
+                        if row["unit"]:
+                            units.add(row["unit"])
 
         if rows == 0:
             part_path.unlink(missing_ok=True)
@@ -167,6 +196,7 @@ def extract_sensor(client, task, run_id):
         "run_id": run_id, "sensor_id": sensor_id, "location_id": location_id,
         "parameter": task["parameter"], "category": task["category"],
         "status": status, "rows": rows, "pages": pages,
+        "windows": len(windows), "overlap_skipped": overlap_skipped,
         "pct_of_window_hours": round(100.0 * rows / WINDOW_HOURS, 1),
         "first_period_utc": first_utc, "last_period_utc": last_utc,
         "duplicate_periods": duplicates, "units": sorted(units), "file": file_name_out,
@@ -182,6 +212,8 @@ def main():
     parser.add_argument("--pilot", action="store_true", help="4 sensors: pm25, pm10, wind_speed, wind_direction")
     parser.add_argument("--limit", type=int, default=None, help="only N sensors spread across the list")
     parser.add_argument("--resume", metavar="RUN_ID", default=None, help="continue an earlier run")
+    parser.add_argument("--chunk-days", type=int, default=None,
+                        help="fetch each sensor in windows of N days (use when full-window requests time out)")
     args = parser.parse_args()
 
     ensure_directories()
@@ -191,14 +223,21 @@ def main():
 
     run_id = args.resume or (("pilot_" if args.pilot else "") + new_run_id())
 
+    if args.chunk_days is not None and args.chunk_days < 7:
+        sys.exit("--chunk-days must be at least 7.")
+    windows = build_windows(args.chunk_days)
+
     done = {sid for sid, row in read_manifest(run_id).items() if row["status"] in ("ok", "empty")}
     pending = tasks[~tasks["sensor_id"].isin(done)]
 
-    est_hours = len(pending) * EST_PAGES_PER_SENSOR * OPENAQ_HOURLY_EXTRACTION_MIN_SECONDS / 3600
+    calls_per_sensor = EST_PAGES_PER_SENSOR + (len(windows) if args.chunk_days else 0)
+    est_hours = len(pending) * calls_per_sensor * OPENAQ_HOURLY_EXTRACTION_MIN_SECONDS / 3600
     print(f"\nRun id        : {run_id}")
     print(f"Window        : {HOURLY_REQUEST_FROM} to {HOURLY_REQUEST_TO}  ({WINDOW_HOURS} hours per sensor)")
     print(f"Sensors total : {len(tasks)}   already done: {len(done & set(tasks['sensor_id']))}   to fetch: {len(pending)}")
-    print(f"Estimated time: up to about {est_hours:.1f} hours (about {EST_PAGES_PER_SENSOR} calls per sensor)")
+    if args.chunk_days:
+        print(f"Chunking      : {len(windows)} windows of {args.chunk_days} days per sensor (1-day overlap, repeats dropped)")
+    print(f"Estimated time: up to about {est_hours:.1f} hours (about {calls_per_sensor} calls per sensor)")
     print("Keep the computer awake (Windows: Settings > Power > Screen and sleep > Never) and the terminal open.\n")
 
     client = OpenAQClient(min_interval=OPENAQ_HOURLY_EXTRACTION_MIN_SECONDS)
@@ -208,7 +247,7 @@ def main():
     try:
         for i, (_, task) in enumerate(pending.iterrows(), 1):
             try:
-                result = extract_sensor(client, task, run_id)
+                result = extract_sensor(client, task, run_id, windows)
             except PermissionError:
                 raise
             except Exception as exc:
@@ -246,6 +285,8 @@ def main():
     summary = {
         "run_id": run_id, "table": TABLE, "window": [HOURLY_REQUEST_FROM, HOURLY_REQUEST_TO],
         "window_hours_per_sensor": WINDOW_HOURS,
+        "chunk_days": args.chunk_days,
+        "overlap_rows_skipped": sum(r.get("overlap_skipped", 0) for r in ok),
         "sensors_requested": len(tasks), "ok": len(ok), "empty": len(empty), "failed": len(bad),
         "total_rows": total_rows,
         "sensors_with_duplicate_periods": sum(1 for r in ok if r["duplicate_periods"] > 0),
