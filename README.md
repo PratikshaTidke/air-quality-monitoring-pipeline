@@ -8,21 +8,21 @@ The pipeline supports incremental data ingestion, automated orchestration using 
 
 ```mermaid
 flowchart TD
-    A[OpenAQ API] --> C[Python Incremental Extraction]
-    B[Open-Meteo API] --> D[Python Precipitation Extraction]
+    A["OpenAQ API"] --> C["Python Incremental Extraction"]
+    B["Open-Meteo API"] --> D["Python Precipitation Extraction"]
 
-    C --> E[Apache Airflow]
+    C --> E["Apache Airflow"]
     D --> E
 
-    E --> F[Google Cloud Storage]
-    F --> G[BigQuery Raw Tables]
+    E --> F["Google Cloud Storage"]
+    F --> G["BigQuery Raw Tables"]
 
-    G --> H[dbt Staging Models]
-    H --> I[dbt Mart Models]
+    G --> H["dbt Staging Models"]
+    H --> I["dbt Mart Models"]
 
-    I --> J[Power BI Dashboard]
+    I --> J["Power BI Dashboard"]
 
-    H --> K[Data Quality Checks]
+    H --> K["Data Quality Checks"]
     I --> K
 ```
 
