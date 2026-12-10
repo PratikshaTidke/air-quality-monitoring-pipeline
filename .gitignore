@@ -57,7 +57,7 @@ logs/
 dbt/target/
 dbt/dbt_packages/
 dbt/logs/
-
+dbt/.user.yml
 # ---------------------------------------------------------------
 # Power BI (local settings only; decide about .pbix files later)
 # ---------------------------------------------------------------
