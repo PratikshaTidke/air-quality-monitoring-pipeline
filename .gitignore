@@ -72,3 +72,11 @@ dbt/.user.yml
 .DS_Store
 Thumbs.db
 desktop.ini
+
+
+# ---------------------------------------------------------------
+# Airflow generated files
+# ---------------------------------------------------------------
+airflow/logs/
+airflow/dags/__pycache__/
+airflow/plugins/__pycache__/
