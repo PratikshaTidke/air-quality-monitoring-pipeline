@@ -1,0 +1,119 @@
+
+version: 2
+
+models:
+
+  - name: dim_locations
+    description: "Dimension table containing monitoring location details."
+    data_tests:
+      - unique:
+          arguments:
+            column_name: location_id
+      - not_null:
+          arguments:
+            column_name: location_id
+
+  - name: dim_sensors
+    description: "Dimension table containing pollution and weather sensor metadata."
+    data_tests:
+      - unique:
+          arguments:
+            column_name: sensor_id
+      - not_null:
+          arguments:
+            column_name: sensor_id
+
+  - name: dim_date
+    description: "Calendar dimension covering the measurement date range."
+    data_tests:
+      - unique:
+          arguments:
+            column_name: measurement_date
+      - not_null:
+          arguments:
+            column_name: measurement_date
+
+  - name: fct_air_quality_hourly
+    description: "Fact table containing hourly air quality measurements."
+    data_tests:
+      - not_null:
+          arguments:
+            column_name: sensor_id
+      - not_null:
+          arguments:
+            column_name: period_start_utc
+      - not_null:
+          arguments:
+            column_name: measurement_date_local
+      - relationships:
+          arguments:
+            column_name: sensor_id
+            to: ref('dim_sensors')
+            field: sensor_id
+      - relationships:
+          arguments:
+            column_name: location_id
+            to: ref('dim_locations')
+            field: location_id
+
+  - name: fct_air_quality_daily
+    description: "Fact table containing daily air quality measurements."
+    data_tests:
+      - not_null:
+          arguments:
+            column_name: sensor_id
+      - not_null:
+          arguments:
+            column_name: period_start_utc
+      - not_null:
+          arguments:
+            column_name: measurement_date_local
+      - relationships:
+          arguments:
+            column_name: sensor_id
+            to: ref('dim_sensors')
+            field: sensor_id
+      - relationships:
+          arguments:
+            column_name: location_id
+            to: ref('dim_locations')
+            field: location_id
+
+  - name: fct_data_quality
+    description: "Fact table monitoring source-wise data completeness."
+    data_tests:
+      - not_null:
+          arguments:
+            column_name: data_source
+      - not_null:
+          arguments:
+            column_name: measurement_date
+      - not_null:
+          arguments:
+            column_name: entity_id
+
+  - name: fct_air_quality_hourly_90d
+    description: "Rolling 90-day hourly air quality fact table optimized for Power BI."
+    data_tests:
+      - not_null:
+          arguments:
+            column_name: sensor_id
+      - not_null:
+          arguments:
+            column_name: location_id
+      - not_null:
+          arguments:
+            column_name: measurement_date_local
+      - not_null:
+          arguments:
+            column_name: measurement_hour_local
+      - relationships:
+          arguments:
+            column_name: sensor_id
+            to: ref('dim_sensors')
+            field: sensor_id
+      - relationships:
+          arguments:
+            column_name: location_id
+            to: ref('dim_locations')
+            field: location_id

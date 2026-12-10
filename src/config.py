@@ -107,13 +107,26 @@ def get_env(name, required=True):
  
  
 def setup_gcp_credentials():
-    """Point Google client libraries at the service-account key file.
-    A relative path in .env is resolved against the project root."""
-    key = Path(get_env("GOOGLE_APPLICATION_CREDENTIALS"))
+    """Use local service-account key when configured; otherwise use ADC."""
+    credentials_path = get_env(
+        "GOOGLE_APPLICATION_CREDENTIALS",
+        required=False
+    )
+
+    # Cloud Run: use the attached service account through ADC.
+    if not credentials_path:
+        return
+
+    # Local development: use the configured JSON key file.
+    key = Path(credentials_path)
     if not key.is_absolute():
         key = PROJECT_ROOT / key
+
     if not key.exists():
-        raise FileNotFoundError(f"Service-account key file not found: {key}")
+        raise FileNotFoundError(
+            f"Service-account key file not found: {key}"
+        )
+
     os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = str(key)
  
  

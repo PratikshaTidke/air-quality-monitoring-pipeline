@@ -1,0 +1,23 @@
+
+version: 2
+
+sources:
+  - name: air_quality
+    database: air-quality-monitoring-513017
+    schema: air_quality
+    description: "Raw air quality, weather and supporting configuration data."
+
+    tables:
+      - name: raw_openaq_hours
+
+      - name: raw_openaq_days
+
+      - name: raw_openmeteo_precip_daily
+
+      - name: raw_locations
+
+      - name: raw_sensors
+
+      - name: raw_location_grid_cells
+
+      - name: raw_load_log

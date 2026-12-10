@@ -17,6 +17,7 @@ profiles.yml
 data/raw/
 data/processed/
 data/metadata/*_cache.jsonl
+data/incremental/
 
 # ---------------------------------------------------------------
 # Dry-run outputs

@@ -1,0 +1,13 @@
+parameter_name,min_value,max_value,check_daily_min
+temperature,-10,55,true
+relativehumidity,0,100,true
+wind_speed,0,50,true
+wind_direction,0,360,false
+pm25,0,2000,false
+pm10,0,3000,false
+no2,0,2000,false
+co,0,100000,false
+o3,0,1000,false
+so2,0,2000,false
+no,0,3000,false
+nox,0,3000,false
